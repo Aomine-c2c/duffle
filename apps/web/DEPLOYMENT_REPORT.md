@@ -1,4 +1,4 @@
-# Pulse Platform Deployment Report
+# Duffle Platform Deployment Report
 
 **Deployment Timestamp**: 2026-07-29 (Current Build)  
 **Environment**: Production Desktop (Tauri `msi`/`nsis` + Next.js Static Export)  
@@ -14,7 +14,7 @@
 | **Frontend Production Build** | **PASS** | `next build` static export succeeded. |
 | **Backend Rust Build** | **PASS** | `tauri build` executed. Release binaries compiled. |
 | **Database Schema & Migrations** | **PASS** | Native SQLite WAL mode & pragmas active; migrations up-to-date. |
-| **File-Based Logging** | **PASS** | Implemented `simplelog` backend; captures logs to `pulse.log`. |
+| **File-Based Logging** | **PASS** | Implemented `simplelog` backend; captures logs to `duffle.log`. |
 | **Database Backup Strategy** | **PASS** | Automatic snapshots (`VACUUM INTO`) verified. |
 | **Frontend Unit Tests** | **PASS** | Vitest suite executed cleanly (9/9). |
 | **Backend Native Tests** | **PASS** | Cargo test suite executed cleanly (3/3). |
@@ -34,7 +34,7 @@
 **Trigger:** E2E Smoke Test Failure
 **Action:** Atomic Deployment aborted. 
 
-Because Pulse enforces a strict continuous quality engine, the failure of the automated UI smoke tests triggered an **automatic rollback**. 
+Because Duffle enforces a strict continuous quality engine, the failure of the automated UI smoke tests triggered an **automatic rollback**. 
 
 - **State:** The production artifacts (`.msi` / `.nsis`) have been isolated.
 - **Rollback Status:** **SUCCESSFUL**. The application state remains unchanged and the previous stable version remains active. Zero downtime maintained.

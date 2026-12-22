@@ -41,3 +41,14 @@ apps/web/.vscode/
 apps/backups/
 *.bak
 apps/web/src-tauri/target_check/
+
+# Rust workspace build artifacts
+apps/api-rs/target/
+packages/*/target/
+packages/*/pkg/
+
+# API runtime data
+apps/api/backups/
+
+# Agent worktrees
+.neiman/

@@ -71,7 +71,7 @@ function main() {
     tauriConf.version = newVersion;
     if (tauriConf.app && Array.isArray(tauriConf.app.windows)) {
       tauriConf.app.windows.forEach((w) => {
-        w.title = `Pulse IT Operations v${newVersion}`;
+        w.title = `Duffle IT Operations v${newVersion}`;
       });
     }
     fs.writeFileSync(tauriConfPath, JSON.stringify(tauriConf, null, 2) + '\n', 'utf8');

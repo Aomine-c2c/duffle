@@ -1,4 +1,4 @@
-# Launch Readiness Specification: Bikita IT Operations Platform
+# Launch Readiness Specification: Duffle IT Operations Platform
 
 **Date:** 2026-08-15  
 **Status:** Approved  
@@ -8,7 +8,7 @@
 
 ## 1. Overview & Objectives
 
-The goal of this design is to resolve all critical, high, and medium defects identified in the Independent Launch-Readiness QA Report (`QA_LAUNCH_READINESS.md`) and achieve production launch readiness for the Bikita IT Operations Platform.
+The goal of this design is to resolve all critical, high, and medium defects identified in the Independent Launch-Readiness QA Report (`QA_LAUNCH_READINESS.md`) and achieve production launch readiness for the Duffle IT Operations Platform.
 
 Key objectives:
 1. Enforce strict authentication and authorization boundaries on both frontend and backend (QA-01).

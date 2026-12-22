@@ -58,7 +58,7 @@ export function RogueDeviceAlertBanner({
 
   return (
     <div className="bg-rose-950/20 border-2 border-rose-500/40 rounded-3xl p-5 md:p-6 shadow-lg backdrop-blur-xl relative overflow-hidden space-y-4">
-      {/* Background Pulse Glow */}
+      {/* Background Duffle Glow */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-rose-500/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
 
       {/* Header */}

@@ -1,8 +1,8 @@
-# Pulse System Optimization & Benchmark Report
+# Duffle System Optimization & Benchmark Report
 
 ## 1. Executive Summary
 
-A comprehensive, system-wide optimization pass was executed across all layers of the Pulse IT Operations Platform: database queries, indexing, frontend code-splitting, API client caching, bundle sizes, rendering, memoization, and memory usage.
+A comprehensive, system-wide optimization pass was executed across all layers of the Duffle IT Operations Platform: database queries, indexing, frontend code-splitting, API client caching, bundle sizes, rendering, memoization, and memory usage.
 
 ---
 

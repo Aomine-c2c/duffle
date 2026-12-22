@@ -14,7 +14,7 @@ export function DashboardLayout({ children }: { children: React.ReactNode }) {
 
   const handleStartTour = () => {
     if (typeof window !== "undefined") {
-      localStorage.removeItem("pulse_tour_completed");
+      localStorage.removeItem("duffle_tour_completed");
     }
     setIsTourOpen(true);
   };

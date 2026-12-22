@@ -1,5 +1,5 @@
 from pathlib import Path
-p=Path(r'C:\Users\armut\404\BikitaIT')
+p=Path(r'C:\Users\armut\404\Duffle')
 def w(r,s): (p/r).write_text(s,encoding='utf-8')
 def rep(r,a,b):
  x=p/r;s=x.read_text(encoding='utf-8');\n if a in s: x.write_text(s.replace(a,b),encoding='utf-8')

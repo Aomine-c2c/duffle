@@ -22,7 +22,7 @@ export class NetworkModule implements AIModule {
         } else {
           message = "All network devices are currently online.";
         }
-      } else if (query.includes("pulse main wifi")) {
+      } else if (query.includes("duffle main wifi")) {
         const wifiDevices = devices.filter((d) => String(d.device_type || d.type || '').toLowerCase().includes('access_point') || String(d.device_type || d.type || '').toLowerCase().includes('wifi'));
         message = `We have ${wifiDevices.length} access points supporting the WiFi network.`;
       }

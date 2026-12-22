@@ -25,10 +25,10 @@ export function DispatchAccessoryModal({
   if (!isOpen || !accessory) return null;
 
   const employees = [
-    { id: "emp-101", name: "Sarah Jenkins", dept: "Engineering", email: "s.jenkins@bikita.io" },
-    { id: "emp-102", name: "David Chen", dept: "Product Design", email: "d.chen@bikita.io" },
-    { id: "emp-103", name: "Alex Rivera", dept: "DevOps & NOC", email: "a.rivera@bikita.io" },
-    { id: "emp-104", name: "Elena Rostova", dept: "Executive", email: "e.rostova@bikita.io" },
+    { id: "emp-101", name: "Sarah Jenkins", dept: "Engineering", email: "s.jenkins@duffle.io" },
+    { id: "emp-102", name: "David Chen", dept: "Product Design", email: "d.chen@duffle.io" },
+    { id: "emp-103", name: "Alex Rivera", dept: "DevOps & NOC", email: "a.rivera@duffle.io" },
+    { id: "emp-104", name: "Elena Rostova", dept: "Executive", email: "e.rostova@duffle.io" },
   ];
 
   const handleSubmit = async (e: React.FormEvent) => {

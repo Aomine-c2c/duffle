@@ -46,7 +46,7 @@ describe('LoginPage', () => {
   it('renders login form elements', () => {
     render(<LoginPage />)
     
-    expect(screen.getByRole('heading', { name: /Sign in to Pulse/i })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /Sign in to Duffle/i })).toBeInTheDocument()
     expect(screen.getByLabelText(/Email/i)).toBeInTheDocument()
     expect(screen.getByLabelText(/Password/i)).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /Sign in/i })).toBeInTheDocument()

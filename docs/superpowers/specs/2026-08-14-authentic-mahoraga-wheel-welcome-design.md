@@ -4,14 +4,14 @@
 **Feature Area:** Welcome / Introduction Page (`/welcome`)  
 **Target Files:**
 
-- [`ParticleSplash.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/intro/ParticleSplash.tsx)
-- [`page.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/app/welcome/page.tsx)
+- [`ParticleSplash.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/intro/ParticleSplash.tsx)
+- [`page.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/app/welcome/page.tsx)
 
 ---
 
 ## 1. Overview & Objectives
 
-Re-architect `/welcome` ([`ParticleSplash.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/intro/ParticleSplash.tsx)) to render an authentic **Eight-Handled Divergent Sila Divine General Mahoraga Wheel (八握剣異戒神将魔虚羅の輪)** in 3D canvas space.
+Re-architect `/welcome` ([`ParticleSplash.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/intro/ParticleSplash.tsx)) to render an authentic **Eight-Handled Divergent Sila Divine General Mahoraga Wheel (八握剣異戒神将魔虚羅の輪)** in 3D canvas space.
 
 The screen uses a dark space backdrop (`bg-slate-950`), allowing the metallic wheel geometry, 8 extended handle grips, glowing 3D micro-grain particles, and adaptation shockwave rings to pop with maximum visual impact.
 

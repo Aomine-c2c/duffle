@@ -49,8 +49,8 @@ _SETTINGS_FILE = os.path.join(
 
 _DEFAULT_SETTINGS = {
     "general": {
-        "orgName": "BikitaIT Infrastructure",
-        "platformName": "Pulse IT Ops",
+        "orgName": "Duffle Infrastructure",
+        "platformName": "Duffle IT Ops",
         "defaultCurrency": "USD ($)",
         "dateFormat": "YYYY-MM-DD",
         "maintenanceMode": False,
@@ -194,7 +194,7 @@ def health_check(request):
     return {
         "status": "ok",
         "version": "0.4.0",
-        "service": "Pulse IT Operations API",
+        "service": "Duffle IT Operations API",
     }
 
 
@@ -1016,15 +1016,15 @@ def test_webhook_notification(request, payload: TestWebhookInSchema):
     start = time.time()
     logs = [f"Dispatching test JSON event to {payload.webhook_url}..."]
     test_body = json.dumps({
-        "text": "Pulse IT Ops Test Alert: Webhook integration verified successfully.",
+        "text": "Duffle IT Ops Test Alert: Webhook integration verified successfully.",
         "timestamp": timezone.now().isoformat(),
-        "source": "BikitaIT Infrastructure",
+        "source": "Duffle Infrastructure",
     }).encode("utf-8")
 
     req = urllib.request.Request(
         payload.webhook_url,
         data=test_body,
-        headers={"Content-Type": "application/json", "User-Agent": "BikitaIT-Pulse/1.0"}
+        headers={"Content-Type": "application/json", "User-Agent": "Duffle/1.0"}
     )
     try:
         with urllib.request.urlopen(req, timeout=4.0) as resp:

@@ -1,5 +1,5 @@
 from pathlib import Path
-root=Path(r'C:\Users\armut\404\BikitaIT\apps\api\src\auth')
+root=Path(r'C:\Users\armut\404\Duffle\apps\api\src\auth')
 (root/'auth.service.spec.ts').write_text("""import { Test, TestingModule } from '@nestjs/testing';
 import { PrismaService } from '../prisma/prisma.service';
 import { AuthService } from './auth.service';

@@ -65,12 +65,12 @@ jobs:
         with:
           projectPath: apps/web
           tagName: ${{ github.ref_name }}
-          releaseName: 'Xiphos ${{ github.ref_name }}'
+          releaseName: 'Duffle ${{ github.ref_name }}'
           releaseBody: |
-            See the [CHANGELOG](https://github.com/Aomine-c2c/bikita-it/blob/main/CHANGELOG.md) for details.
+            See the [CHANGELOG](https://github.com/Aomine-c2c/duffle/blob/main/CHANGELOG.md) for details.
 
             ### Installation
-            Download and run `Xiphos_${{ github.ref_name }}_x64-setup.exe` to install.
+            Download and run `Duffle_${{ github.ref_name }}_x64-setup.exe` to install.
             Existing installations will auto-update within the hour.
           releaseDraft: false
           prerelease: false

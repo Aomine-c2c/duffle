@@ -1,13 +1,13 @@
-- C:\Users\armut\404\BikitaIT\harden_project.py: One-time repository hardening script used to apply launch-readiness fixes.- C:\Users\armut\404\BikitaIT\fix_validation.py: One-time script for lint configuration and concrete validation fixes.
-- C:\Users\armut\404\BikitaIT\finalize_validation.py: One-time script that finalizes lint compatibility and resolves remaining actionable API warnings.
-- C:\Users\armut\404\BikitaIT\fix_tests.py: One-time script that repairs isolated Auth unit tests and adds setup-status coverage.
-- C:\Users\armut\404\BikitaIT\.env.example: Placeholder-only environment variable template.
-- C:\Users\armut\404\BikitaIT\README.md: Setup, validation, migration, and production deployment documentation.
-- C:\Users\armut\404\BikitaIT\LAUNCH_READINESS.md: Concise launch audit summary, validation outcomes, blockers, required variables, and preview URL.
-- C:\Users\armut\404\BikitaIT\scripts\smoke-test.mjs: Automated HTTP/product-marker preview smoke test.
-- C:\Users\armut\404\BikitaIT\apps\web\test\config.test.mjs: Automated same-origin frontend API configuration test.
-- C:\Users\armut\404\BikitaIT\apps\api\src\auth\initialize-admin.dto.ts: Validated first-admin request DTO.
+- C:\Users\armut\404\Duffle\harden_project.py: One-time repository hardening script used to apply launch-readiness fixes.- C:\Users\armut\404\Duffle\fix_validation.py: One-time script for lint configuration and concrete validation fixes.
+- C:\Users\armut\404\Duffle\finalize_validation.py: One-time script that finalizes lint compatibility and resolves remaining actionable API warnings.
+- C:\Users\armut\404\Duffle\fix_tests.py: One-time script that repairs isolated Auth unit tests and adds setup-status coverage.
+- C:\Users\armut\404\Duffle\.env.example: Placeholder-only environment variable template.
+- C:\Users\armut\404\Duffle\README.md: Setup, validation, migration, and production deployment documentation.
+- C:\Users\armut\404\Duffle\LAUNCH_READINESS.md: Concise launch audit summary, validation outcomes, blockers, required variables, and preview URL.
+- C:\Users\armut\404\Duffle\scripts\smoke-test.mjs: Automated HTTP/product-marker preview smoke test.
+- C:\Users\armut\404\Duffle\apps\web\test\config.test.mjs: Automated same-origin frontend API configuration test.
+- C:\Users\armut\404\Duffle\apps\api\src\auth\initialize-admin.dto.ts: Validated first-admin request DTO.
 
-- C:\Users\armut\404\BikitaIT\QA_LAUNCH_READINESS.md: Independent browser-based launch QA report covering all primary routes, API/console evidence, flow results, nine reproducible defects with severities, launch gates, and NO-GO recommendation.
-- C:\Users\armut\404\BikitaIT\finalize_qa_fixes.py: One-time scripted patch for independent QA remediation (fail-closed setup, CSP, mock-data disclosure, 404 semantics, mobile/accessibility/tour fixes).
-- C:\Users\armut\404\BikitaIT\complete_qa_fixes.py: Follow-up deterministic patch completing responsive navigation, semantics, invalid-record handling, and regression tests after a source-text mismatch.
+- C:\Users\armut\404\Duffle\QA_LAUNCH_READINESS.md: Independent browser-based launch QA report covering all primary routes, API/console evidence, flow results, nine reproducible defects with severities, launch gates, and NO-GO recommendation.
+- C:\Users\armut\404\Duffle\finalize_qa_fixes.py: One-time scripted patch for independent QA remediation (fail-closed setup, CSP, mock-data disclosure, 404 semantics, mobile/accessibility/tour fixes).
+- C:\Users\armut\404\Duffle\complete_qa_fixes.py: Follow-up deterministic patch completing responsive navigation, semantics, invalid-record handling, and regression tests after a source-text mismatch.

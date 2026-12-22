@@ -13,14 +13,14 @@ YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 NC='\033[0m'
 
-info()    { echo -e "${BLUE}[pulse]${NC} $*"; }
-success() { echo -e "${GREEN}[pulse]${NC} $*"; }
-warn()    { echo -e "${YELLOW}[pulse]${NC} $*"; }
-err()     { echo -e "${RED}[pulse]${NC} $*" >&2; }
+info()    { echo -e "${BLUE}[duffle]${NC} $*"; }
+success() { echo -e "${GREEN}[duffle]${NC} $*"; }
+warn()    { echo -e "${YELLOW}[duffle]${NC} $*"; }
+err()     { echo -e "${RED}[duffle]${NC} $*" >&2; }
 
 usage() {
   cat <<EOF
-Pulse IT Operations Platform (v${VERSION}) — Dev & Release CLI
+Duffle IT Operations Platform (v${VERSION}) — Dev & Release CLI
 
 Usage:
   ./run.sh <mode> [options]
@@ -30,6 +30,7 @@ Developer Modes:
   --dev-full      Launch Tauri desktop + Next.js + Django API
   --dev-web       Launch Next.js web frontend only (http://localhost:3000)
   --dev-api       Launch Django API only (http://127.0.0.1:3001)
+  --dev-api-rs    Launch Rust API (apps/api-rs) only (http://127.0.0.1:3001)
 
 Validation & Build Modes:
   --check         Run full checks (typecheck, lint, unit tests, Rust cargo check)
@@ -112,6 +113,14 @@ cmd_dev_api() {
   "$API_DIR/venv/bin/python" manage.py runserver 0.0.0.0:3001
 }
 
+API_RS_DIR="$ROOT_DIR/apps/api-rs"
+
+cmd_dev_api_rs() {
+  info "Building & starting Rust API (duffle-api) on :3001..."
+  (cd "$API_RS_DIR" && cargo build --release)
+  cd "$API_RS_DIR" && ./target/release/duffle-api
+}
+
 TAURI_BIN="$ROOT_DIR/node_modules/.bin/tauri"
 
 cmd_dev() {
@@ -152,7 +161,7 @@ cmd_check() {
 
 cmd_build_linux() {
   ensure_node_deps
-  info "Building Linux installers (AppImage, .deb) for Pulse v${VERSION}..."
+  info "Building Linux installers (AppImage, .deb) for Duffle v${VERSION}..."
   cd "$WEB_DIR"
   "$TAURI_BIN" build --bundles appimage,deb
   success "Linux build complete!"
@@ -161,7 +170,7 @@ cmd_build_linux() {
 cmd_build_win() {
   ensure_node_deps
   ensure_win_cross_tools
-  info "Cross-compiling Windows NSIS (.exe) installer for Pulse v${VERSION}..."
+  info "Cross-compiling Windows NSIS (.exe) installer for Duffle v${VERSION}..."
   cd "$WEB_DIR"
   "$TAURI_BIN" build --runner cargo-xwin --target x86_64-pc-windows-msvc --bundles nsis
   success "Windows NSIS build complete!"
@@ -191,7 +200,7 @@ cmd_package_release() {
       warn "Git tag v${VERSION} already exists; skipping tag creation."
     else
       info "Creating local git tag v${VERSION}..."
-      git -C "$ROOT_DIR" tag -a "v${VERSION}" -m "Release Pulse IT Operations v${VERSION}"
+      git -C "$ROOT_DIR" tag -a "v${VERSION}" -m "Release Duffle IT Operations v${VERSION}"
       success "Created local tag v${VERSION} (not pushed)."
     fi
   fi
@@ -216,6 +225,7 @@ case "$MODE" in
   --dev-full)    cmd_dev_full ;;
   --dev-web)     cmd_dev_web ;;
   --dev-api)     cmd_dev_api ;;
+  --dev-api-rs)  cmd_dev_api_rs ;;
   --check)       cmd_check ;;
   --build-linux) cmd_build_linux ;;
   --build-win)   cmd_build_win ;;

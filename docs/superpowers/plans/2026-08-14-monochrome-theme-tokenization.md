@@ -20,7 +20,7 @@
 
 **Files:**
 
-- Modify: [`apps/web/src/components/tutorial/GuidedTour.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/tutorial/GuidedTour.tsx)
+- Modify: [`apps/web/src/components/tutorial/GuidedTour.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/tutorial/GuidedTour.tsx)
 
 **Interfaces:**
 
@@ -72,8 +72,8 @@
 
 **Files:**
 
-- Modify: [`apps/web/src/components/layout/Header.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/layout/Header.tsx)
-- Modify: [`apps/web/src/components/layout/AIAssistantSidebar.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/layout/AIAssistantSidebar.tsx)
+- Modify: [`apps/web/src/components/layout/Header.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/layout/Header.tsx)
+- Modify: [`apps/web/src/components/layout/AIAssistantSidebar.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/layout/AIAssistantSidebar.tsx)
 
 **Interfaces:**
 
@@ -109,8 +109,8 @@
 
 **Files:**
 
-- Modify: [`apps/web/src/components/software/SoftwareAIOptimizer.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/software/SoftwareAIOptimizer.tsx)
-- Modify: [`apps/web/src/components/service-desk/TicketDrawer.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/service-desk/TicketDrawer.tsx)
+- Modify: [`apps/web/src/components/software/SoftwareAIOptimizer.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/software/SoftwareAIOptimizer.tsx)
+- Modify: [`apps/web/src/components/service-desk/TicketDrawer.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/service-desk/TicketDrawer.tsx)
 
 **Interfaces:**
 
@@ -146,8 +146,8 @@
 
 **Files:**
 
-- Modify: [`apps/web/src/components/network/DiscoveryStagingTable.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/network/DiscoveryStagingTable.tsx)
-- Modify: [`apps/web/src/components/network/ConnectionFormModal.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/network/ConnectionFormModal.tsx)
+- Modify: [`apps/web/src/components/network/DiscoveryStagingTable.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/network/DiscoveryStagingTable.tsx)
+- Modify: [`apps/web/src/components/network/ConnectionFormModal.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/network/ConnectionFormModal.tsx)
 
 **Interfaces:**
 

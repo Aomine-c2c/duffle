@@ -1,29 +1,29 @@
 import os
 
-ROOT_DIR = r"c:\Users\armut\404\BikitaIT"
+ROOT_DIR = r"c:\Users\armut\404\Duffle"
 
 REPLACEMENTS = [
-    ("Xiphos IT Operations Platform", "Pulse IT Operations Platform"),
-    ("XIPHOS IT Operations Platform", "Pulse IT Operations Platform"),
-    ("Xiphos IT Operations", "Pulse IT Operations"),
-    ("xiphos-platform", "pulse-platform"),
-    ("xiphos_tour_completed", "pulse_tour_completed"),
-    ("XIPHOS Enterprise", "PULSE Enterprise"),
-    ("Xiphos AI", "Pulse AI"),
-    ("com.xiphos.itops", "com.pulse.itops"),
-    ("Xiphos API Client", "Pulse API Client"),
-    ("Xiphos Tauri IPC Client", "Pulse Tauri IPC Client"),
-    ("Sign in to Xiphos", "Sign in to Pulse"),
-    ("Xiphos Initialization", "Pulse Initialization"),
-    ("BikitaIT", "Pulse"),
-    ("Bikita IT", "Pulse"),
-    ("bikita-api", "pulse-api"),
-    ("bikita-web", "pulse-web"),
-    ("bikita main wifi", "pulse main wifi"),
-    ("com.bikitait.helpdesk", "com.pulse.helpdesk"),
-    ("XIPHOS", "PULSE"),
-    ("Xiphos", "Pulse"),
-    ("xiphos", "pulse"),
+    ("Duffle IT Operations Platform", "Duffle IT Operations Platform"),
+    ("DUFFLE IT Operations Platform", "Duffle IT Operations Platform"),
+    ("Duffle IT Operations", "Duffle IT Operations"),
+    ("duffle-platform", "duffle-platform"),
+    ("duffle_tour_completed", "duffle_tour_completed"),
+    ("DUFFLE Enterprise", "DUFFLE Enterprise"),
+    ("Duffle AI", "Duffle AI"),
+    ("com.duffle.itops", "com.duffle.itops"),
+    ("Duffle API Client", "Duffle API Client"),
+    ("Duffle Tauri IPC Client", "Duffle Tauri IPC Client"),
+    ("Sign in to Duffle", "Sign in to Duffle"),
+    ("Duffle Initialization", "Duffle Initialization"),
+    ("Duffle", "Duffle"),
+    ("Duffle IT", "Duffle"),
+    ("duffle-api", "duffle-api"),
+    ("duffle-web", "duffle-web"),
+    ("duffle main wifi", "duffle main wifi"),
+    ("com.duffleit.helpdesk", "com.duffle.helpdesk"),
+    ("DUFFLE", "DUFFLE"),
+    ("Duffle", "Duffle"),
+    ("duffle", "pulse"),
 ]
 
 TARGET_FILES = [

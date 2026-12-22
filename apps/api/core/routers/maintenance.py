@@ -3,7 +3,7 @@ from typing import List, Optional
 from ninja import Router, Schema
 from django.shortcuts import get_object_or_404
 from core.models import MaintenanceTask
-from core.maintenance_seed import BIKITA_MAINTENANCE_TASKS
+from core.maintenance_seed import DUFFLE_MAINTENANCE_TASKS
 
 router = Router(tags=["Maintenance Plan"])
 
@@ -32,7 +32,7 @@ def ensure_seeded() -> None:
                 evidence_record=evidence,
                 status="Not Started",
             )
-            for (code, freq, system_asset, activity, procedure, owner, timing, priority, evidence) in BIKITA_MAINTENANCE_TASKS
+            for (code, freq, system_asset, activity, procedure, owner, timing, priority, evidence) in DUFFLE_MAINTENANCE_TASKS
         ])
 
 

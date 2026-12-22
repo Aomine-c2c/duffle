@@ -1,6 +1,6 @@
-# Pulse IT Operations Platform
+# Duffle IT Operations Platform
 
-Pulse is an enterprise-grade IT Operations, Asset Management, Network Discovery, and Help Desk Platform designed for high-density IT environments.
+Duffle is an enterprise-grade IT Operations, Asset Management, Network Discovery, and Help Desk Platform designed for high-density IT environments.
 
 ## 🚀 Quick Start
 

@@ -24,7 +24,7 @@ export const TOUR_STEPS: TourStep[] = [
     route: "/",
     targetSelector: '[data-tour="mission-control"]',
     title: "Mission Control Dashboard",
-    description: "Welcome to PULSE IT Operations! This central hub displays live system telemetry, active hardware counts, assets at risk, and real-time operational status.",
+    description: "Welcome to DUFFLE IT Operations! This central hub displays live system telemetry, active hardware counts, assets at risk, and real-time operational status.",
     icon: LayoutDashboard,
     category: "Overview",
   },
@@ -131,7 +131,7 @@ export function GuidedTour({
   useEffect(() => {
     if (isOpen === undefined && typeof window !== "undefined") {
       const isExemptRoute = pathname === "/setup" || pathname === "/login" || pathname === "/welcome" || pathname === "/portal";
-      const hasCompleted = localStorage.getItem("pulse_tour_completed");
+      const hasCompleted = localStorage.getItem("duffle_tour_completed");
       if (!hasCompleted && !isExemptRoute && pathname === "/") {
         // eslint-disable-next-line react-hooks/set-state-in-effect
         setAutoActive(true);
@@ -234,7 +234,7 @@ export function GuidedTour({
   const handleClose = useCallback(() => {
     setAutoActive(false);
     if (typeof window !== "undefined") {
-      localStorage.setItem("pulse_tour_completed", "true");
+      localStorage.setItem("duffle_tour_completed", "true");
     }
     if (onClose) onClose();
   }, [onClose]);
@@ -446,7 +446,7 @@ export function GuidedTour({
                 </div>
                 <h3 className="text-base font-black text-foreground">Onboarding Tour Complete!</h3>
                 <p className="text-xs text-muted-foreground mt-1 max-w-xs">
-                  You are now ready to operate the PULSE IT platform. You can relaunch this tour anytime from the header.
+                  You are now ready to operate the DUFFLE IT platform. You can relaunch this tour anytime from the header.
                 </p>
               </motion.div>
             )}

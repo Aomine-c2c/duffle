@@ -54,10 +54,10 @@ export function AuditEventDrawer({
       event_id: event.id || "EVT-90421",
       timestamp: event.timestamp || new Date().toISOString(),
       action: event.action || "ASSET_REASSIGNED",
-      actor: event.user || "admin@bikita.io",
+      actor: event.user || "admin@duffle.io",
       ip_address: event.ip || "192.168.1.45",
       geo_location: "Frankfurt, DE (AWS eu-central-1)",
-      user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) BikitaDesktop/2.4.0",
+      user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) DuffleDesktop/2.4.0",
       before: beforeState,
       after: afterState,
     },
@@ -153,7 +153,7 @@ export function AuditEventDrawer({
                   <p className="text-muted-foreground flex items-center gap-1">
                     <User className="w-3 h-3 text-primary" /> Actor Account
                   </p>
-                  <p className="font-bold text-foreground mt-0.5 font-mono">{event.user || event.actor || "admin@bikita.io"}</p>
+                  <p className="font-bold text-foreground mt-0.5 font-mono">{event.user || event.actor || "admin@duffle.io"}</p>
                 </div>
 
                 <div>

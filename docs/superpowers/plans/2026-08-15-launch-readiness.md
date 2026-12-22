@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Remediate all critical, high, and medium launch-readiness defects (QA-01 through QA-08) across the Bikita IT Operations Platform to achieve production-grade security, data integrity, responsive UX, and accessibility.
+**Goal:** Remediate all critical, high, and medium launch-readiness defects (QA-01 through QA-08) across the Duffle IT Operations Platform to achieve production-grade security, data integrity, responsive UX, and accessibility.
 
 **Architecture:** Implement Next.js route-protection middleware and backend JWT/role security; enforce proper HTTP 404 routing with zeroed/offline banners (eliminating mock data); secure setup initialization; and implement responsive mobile navigation and accessible guided tour onboarding.
 
@@ -73,7 +73,7 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
-  const token = request.cookies.get("pulse_access_token")?.value || 
+  const token = request.cookies.get("duffle_access_token")?.value || 
                 request.cookies.get("token")?.value;
 
   if (!token) {

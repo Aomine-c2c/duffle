@@ -39,7 +39,7 @@ const ALL_SIDEBAR_ITEMS = [
 function getUserRole(): string {
   if (typeof window === "undefined") return "SUPER_ADMIN";
   try {
-    const token = localStorage.getItem("token") || localStorage.getItem("pulse_access_token");
+    const token = localStorage.getItem("token") || localStorage.getItem("duffle_access_token");
     if (token) {
       const parts = token.split(".");
       if (parts.length === 3) {
@@ -55,7 +55,7 @@ export function Sidebar({ isMobileOpen, onMobileClose }: { isMobileOpen?: boolea
   const pathname = usePathname();
   const [isHovered, setIsHovered] = useState(false);
   const { t } = useTranslation("common");
-  const [orgName, setOrgName] = useState<string>("PULSE Enterprise");
+  const [orgName, setOrgName] = useState<string>("DUFFLE Enterprise");
   const [userRole] = useState<string>(() => (typeof window !== "undefined" ? getUserRole() : "SUPER_ADMIN"));
 
   const { data: badgesData } = useQuery({

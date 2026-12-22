@@ -1,4 +1,4 @@
-# Bikita IT Operations Platform
+# Duffle IT Operations Platform
 
 A responsive IT operations platform for hardware assets, inventory, employees, locations, repairs, network discovery, reporting, and initial administrator setup. 
 

@@ -1,6 +1,6 @@
-# BikitaIT Production Launch Readiness & Verification Checklist
+# Duffle Production Launch Readiness & Verification Checklist
 
-**Platform:** Bikita IT Operations Monorepo (Next.js 16 / React 19 + Django 5.2 Ninja REST API)  
+**Platform:** Duffle IT Operations Monorepo (Next.js 16 / React 19 + Django 5.2 Ninja REST API)  
 **Governance:** 5-Tier Institutional RBAC (`SUPER_ADMIN`, `HOD`, `TECHNICIAN`, `EMPLOYEE`, `STUDENT`)  
 **Helpdesk:** Dual Authenticated & Anonymous Public Reporting with Reference Code Tracking (`TIK-XXXXXX`)  
 **Status:** **READY FOR PRODUCTION / STAGING DEPLOYMENT**
@@ -17,7 +17,7 @@ Follow these steps sequentially to verify all system capabilities end-to-end.
 
 1. **Start the Django Backend API**:
    ```powershell
-   cd c:\Users\armut\404\BikitaIT\apps\api
+   cd c:\Users\armut\404\Duffle\apps\api
    .\venv\Scripts\activate
    python manage.py migrate
    python manage.py runserver 3001
@@ -27,7 +27,7 @@ Follow these steps sequentially to verify all system capabilities end-to-end.
 
 2. **Start the Next.js Frontend Web App**:
    ```powershell
-   cd c:\Users\armut\404\BikitaIT\apps\web
+   cd c:\Users\armut\404\Duffle\apps\web
    npm run dev
    ```
    - **Verification**: Open [http://localhost:3000](http://localhost:3000) in your browser.
@@ -48,7 +48,7 @@ Follow these steps sequentially to verify all system capabilities end-to-end.
     - **Description**: `The Dell display in Lab 2 turns off every few minutes.`
     - **Priority**: `High`
     - **Reporter Name**: `Kudzi Moyo`
-    - **Email**: `kudzi@student.bikita.ac.zw`
+    - **Email**: `kudzi@student.duffle.ac.zw`
     - **Location**: `Block B, Lab 2`
   - Click **"Submit Incident Report"**.
   - **Verify**: Green confirmation banner appears showing unique tracking code (e.g. `TIK-84920`) with a "Copy" button.
@@ -89,7 +89,7 @@ Follow these steps sequentially to verify all system capabilities end-to-end.
   - **Create a Student**:
     - **Username**: `student_kudzi`
     - **Full Name**: `Kudzi Moyo`
-    - **Email**: `kudzi.moyo@student.bikita.ac.zw`
+    - **Email**: `kudzi.moyo@student.duffle.ac.zw`
     - **Role**: `Student`
     - **Password**: `Password123!`
     - Click **"Create Account"** -> **Verify**: `student_kudzi` appears in roster.
@@ -182,23 +182,23 @@ To guarantee zero data loss during platform upgrades and schema migrations:
 
 Every operational module now supports instant 1-click **Excel Spreadsheet Exports** (.xls/.xlsx compatible) and **Official Print Sheets**:
 
-1. **Hardware Device Roster ([/assets](file:///c:/Users/armut/404/BikitaIT/apps/web/src/app/assets/page.tsx))**:
+1. **Hardware Device Roster ([/assets](file:///c:/Users/armut/404/Duffle/apps/web/src/app/assets/page.tsx))**:
    - **Excel Export**: Tag, Name, Category, Make/Model, Serial, Status, Assignee, Location, Cost, and Date with summary chips.
    - **Print Sheet**: Formatted institutional letterhead layout ready for A4 landscape clipboard or paper audit.
 
-2. **Network Infrastructure ([/network](file:///c:/Users/armut/404/BikitaIT/apps/web/src/app/network/page.tsx))**:
+2. **Network Infrastructure ([/network](file:///c:/Users/armut/404/Duffle/apps/web/src/app/network/page.tsx))**:
    - **Excel Export**: Device Name, IP, MAC, Switch Type, Status, Latency ms, Location, Last Seen.
    - **Print Sheet**: Clean network topology device list with online/offline tally.
 
-3. **Consumables & Inventory ([/inventory](file:///c:/Users/armut/404/BikitaIT/apps/web/src/app/inventory/page.tsx))**:
+3. **Consumables & Inventory ([/inventory](file:///c:/Users/armut/404/Duffle/apps/web/src/app/inventory/page.tsx))**:
    - **Excel Export**: SKU, Item Name, Category, Qty, Min Stock, Bin Location, Status, Unit Cost.
    - **Print Sheet**: Warehouse inventory audit count sheet.
 
-4. **Helpdesk & Service Tickets ([/helpdesk](file:///c:/Users/armut/404/BikitaIT/apps/web/src/app/helpdesk/page.tsx))**:
+4. **Helpdesk & Service Tickets ([/helpdesk](file:///c:/Users/armut/404/Duffle/apps/web/src/app/helpdesk/page.tsx))**:
    - **Excel Export**: Tracking Code, Title, Category, Priority, Status, Reporter, Assigned Tech, Date.
    - **Print Sheet**: Service desk physical docket summary.
 
-5. **Executive Analytics ([/reports](file:///c:/Users/armut/404/BikitaIT/apps/web/src/app/reports/page.tsx))**:
+5. **Executive Analytics ([/reports](file:///c:/Users/armut/404/Duffle/apps/web/src/app/reports/page.tsx))**:
    - Multi-format exports: Excel Spreadsheet, CSV dataset, and PDF executive reports.
 
 ---

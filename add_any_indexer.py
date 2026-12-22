@@ -2,8 +2,8 @@ import re
 import os
 
 files = [
-    r"c:\Users\armut\404\BikitaIT\apps\web\src\lib\core\entities.ts",
-    r"c:\Users\armut\404\BikitaIT\apps\web\src\lib\api.ts"
+    r"c:\Users\armut\404\Duffle\apps\web\src\lib\core\entities.ts",
+    r"c:\Users\armut\404\Duffle\apps\web\src\lib\api.ts"
 ]
 
 for path in files:

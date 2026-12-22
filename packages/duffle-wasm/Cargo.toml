@@ -1,0 +1,12 @@
+[package]
+name = "duffle-wasm"
+version = "0.4.0"
+edition = "2021"
+description = "Duffle compute kernel compiled to WebAssembly (raw C ABI, no wasm-bindgen)"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

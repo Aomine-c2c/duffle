@@ -12,7 +12,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Pulse IT Operations Platform v2.0",
+  title: "Duffle IT Operations Platform v2.0",
   description: "Enterprise IT Operations Platform — Asset Management, Knowledge Base, Operations Center, and Documentation",
 };
 

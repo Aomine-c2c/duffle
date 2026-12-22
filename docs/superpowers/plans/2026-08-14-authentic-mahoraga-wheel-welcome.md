@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Re-architect `/welcome` ([`ParticleSplash.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/intro/ParticleSplash.tsx)) to render the exact 8-Handled Divine General Mahoraga Wheel matching the user's reference image on a pitch black background (`#000000`).
+**Goal:** Re-architect `/welcome` ([`ParticleSplash.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/intro/ParticleSplash.tsx)) to render the exact 8-Handled Divine General Mahoraga Wheel matching the user's reference image on a pitch black background (`#000000`).
 
 **Exact Geometry & Proportions from Reference Image:**
 
@@ -20,7 +20,7 @@
 
 **Files:**
 
-- Modify: [`apps/web/src/components/intro/ParticleSplash.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/intro/ParticleSplash.tsx)
+- Modify: [`apps/web/src/components/intro/ParticleSplash.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/intro/ParticleSplash.tsx)
 
 **Interfaces:**
 

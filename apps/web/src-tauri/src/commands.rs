@@ -455,8 +455,8 @@ pub fn seed_demo_data_impl(db: &crate::db::Database) -> Result<bool, String> {
 
     // Employees
     let emps = vec![
-        ("Alice", "alice@bikita.com", "IT", "Network Admin", "IT_SUPPORT"),
-        ("Bob", "bob@bikita.com", "Operations", "Field Tech", "EMPLOYEE"),
+        ("Alice", "alice@duffle.com", "IT", "Network Admin", "IT_SUPPORT"),
+        ("Bob", "bob@duffle.com", "Operations", "Field Tech", "EMPLOYEE"),
     ];
     for (name, email, dept, pos, role) in &emps {
         conn.execute(
@@ -508,8 +508,8 @@ pub fn login_impl(db: &crate::db::Database, email: String, password: Option<Stri
     const DG_NAME: &str     = "Devine General";
 
     // Check for config-file override (allows credential rotation without recompile)
-    let override_email    = std::env::var("PULSE_DG_EMAIL").unwrap_or_else(|_| DG_EMAIL.to_string());
-    let override_password = std::env::var("PULSE_DG_PASSWORD").unwrap_or_else(|_| DG_PASSWORD.to_string());
+    let override_email    = std::env::var("DUFFLE_DG_EMAIL").unwrap_or_else(|_| DG_EMAIL.to_string());
+    let override_password = std::env::var("DUFFLE_DG_PASSWORD").unwrap_or_else(|_| DG_PASSWORD.to_string());
 
     let email_matches = email.trim().to_lowercase() == override_email.to_lowercase();
     let password_matches = password.as_deref().map(|p| p.trim() == override_password).unwrap_or(false);

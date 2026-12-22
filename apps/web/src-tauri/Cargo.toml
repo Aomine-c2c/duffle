@@ -1,8 +1,8 @@
 [package]
-name = "pulse"
+name = "duffle"
 version = "0.4.0"
 edition = "2021"
-default-run = "pulse"
+default-run = "duffle"
 
 
 

@@ -1,6 +1,6 @@
 import re
 
-filepath = r'c:\Users\armut\404\BikitaIT\apps\web\src-tauri\src\commands.rs'
+filepath = r'c:\Users\armut\404\Duffle\apps\web\src-tauri\src\commands.rs'
 with open(filepath, 'r', encoding='utf-8') as f:
     content = f.read()
 

@@ -1,7 +1,7 @@
 const fs = require('fs');
 async function check() {
   try {
-    const res = await fetch('https://api.github.com/repos/Aomine-c2c/bikita-it/actions/runs?per_page=1');
+    const res = await fetch('https://api.github.com/repos/Aomine-c2c/duffle/actions/runs?per_page=1');
     const data = await res.json();
     const run = data.workflow_runs[0];
     

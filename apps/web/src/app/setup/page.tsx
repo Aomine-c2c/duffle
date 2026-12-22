@@ -29,10 +29,10 @@ export default function SetupWizardPage() {
   // Step 2: Master Account Creation
   const [formData, setFormData] = useState({
     name: "System Administrator",
-    email: "admin@bikitaminerals.com",
+    email: "admin@duffle.com",
     password: "",
     confirmPassword: "",
-    orgName: "Bikita Minerals IT Operations",
+    orgName: "Duffle IT Operations",
   });
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
@@ -74,7 +74,7 @@ export default function SetupWizardPage() {
       setTestStatus("success");
       setServerInfo({
         version: healthData.version || "0.4.0",
-        service: healthData.service || "Pulse IT Operations API",
+        service: healthData.service || "Duffle IT Operations API",
         latency,
         isSetupComplete: !!checkData.isSetupComplete,
       });
@@ -95,7 +95,7 @@ export default function SetupWizardPage() {
     if (serverInfo.isSetupComplete) {
       // Server already has an admin database configured
       if (typeof window !== "undefined") {
-        localStorage.setItem("pulse_client_setup_completed", "true");
+        localStorage.setItem("duffle_client_setup_completed", "true");
       }
       router.push("/login");
     } else {
@@ -131,7 +131,7 @@ export default function SetupWizardPage() {
       });
 
       if (typeof window !== "undefined") {
-        localStorage.setItem("pulse_client_setup_completed", "true");
+        localStorage.setItem("duffle_client_setup_completed", "true");
         localStorage.setItem("has_seen_welcome", "true");
       }
 
@@ -162,11 +162,11 @@ export default function SetupWizardPage() {
           </div>
           <div>
             <CardTitle className="text-2xl font-extrabold tracking-tight text-gradient">
-              {step === 1 ? "Pulse System Setup" : "Initialize Master Account"}
+              {step === 1 ? "Duffle System Setup" : "Initialize Master Account"}
             </CardTitle>
             <CardDescription className="text-sm mt-1 text-muted-foreground font-medium">
               {step === 1
-                ? "Connect this client application to your central Pulse server."
+                ? "Connect this client application to your central Duffle server."
                 : "Create your root administrator profile to secure the platform."}
             </CardDescription>
           </div>
@@ -298,7 +298,7 @@ export default function SetupWizardPage() {
                 id="orgName"
                 value={formData.orgName}
                 onChange={(e) => setFormData({ ...formData, orgName: e.target.value })}
-                placeholder="Bikita Minerals IT Operations"
+                placeholder="Duffle IT Operations"
                 required
                 className="h-10 text-xs bg-background/60"
               />
@@ -327,7 +327,7 @@ export default function SetupWizardPage() {
                 type="email"
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                placeholder="admin@bikitaminerals.com"
+                placeholder="admin@duffle.com"
                 required
                 className="h-10 text-xs bg-background/60"
               />
@@ -395,7 +395,7 @@ export default function SetupWizardPage() {
         )}
 
         <CardFooter className="bg-muted/20 border-t border-border/40 py-3 px-6 flex items-center justify-between text-[11px] text-muted-foreground">
-          <span>Pulse IT Operations v0.4.0</span>
+          <span>Duffle IT Operations v0.4.0</span>
           <span>Enterprise Mining Edition</span>
         </CardFooter>
       </Card>

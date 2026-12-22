@@ -7,13 +7,13 @@ test.describe('Security Boundaries', () => {
   test('Unauthenticated user is redirected when accessing settings', async ({ page }) => {
     await page.goto('/settings');
     // It should either render a login form or redirect to /login
-    // Pulse handles this in middleware or client guards
-    await expect(page.getByRole('heading', { name: 'Sign in to Pulse' })).toBeVisible({ timeout: 5000 });
+    // Duffle handles this in middleware or client guards
+    await expect(page.getByRole('heading', { name: 'Sign in to Duffle' })).toBeVisible({ timeout: 5000 });
   });
 
   test('Unauthenticated user is redirected when accessing reports', async ({ page }) => {
     await page.goto('/reports');
-    await expect(page.getByRole('heading', { name: 'Sign in to Pulse' })).toBeVisible({ timeout: 5000 });
+    await expect(page.getByRole('heading', { name: 'Sign in to Duffle' })).toBeVisible({ timeout: 5000 });
   });
 
   test('Unauthenticated user cannot access API directly', async ({ request }) => {

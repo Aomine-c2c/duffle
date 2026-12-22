@@ -9,7 +9,7 @@ pub struct Database {
 impl Database {
     pub fn new(app_dir: PathBuf) -> std::result::Result<Self, Box<dyn std::error::Error>> {
         std::fs::create_dir_all(&app_dir)?;
-        let db_path = app_dir.join("pulse.db");
+        let db_path = app_dir.join("duffle.db");
         let conn = Connection::open(db_path)?;
         let db = Database { conn: Mutex::new(conn) };
         db.migrate()?;
@@ -282,11 +282,11 @@ impl Database {
             -- EMPLOYEES
             INSERT OR IGNORE INTO employees (id, name, email, department, position, role)
             VALUES 
-                ('emp-001', 'Devine Mutimbire', 'devine.general@bikitaminerals.com', 'Management', 'General Manager', 'ADMIN'),
-                ('emp-002', 'Tawanda Ndlovu', 'tawanda.n@bikitaminerals.com', 'IT', 'Lead Network Engineer', 'ADMIN'),
-                ('emp-003', 'Grace Shiri', 'grace.s@bikitaminerals.com', 'Finance', 'Finance Manager', 'EMPLOYEE'),
-                ('emp-004', 'Tanaka Moyo', 'tanaka.m@bikitaminerals.com', 'Engineering', 'Mining Engineer', 'EMPLOYEE'),
-            ('emp-005', 'Farai Chigora', 'farai.c@bikitaminerals.com', 'Logistics', 'Logistics Coordinator', 'EMPLOYEE');
+                ('emp-001', 'Devine Mutimbire', 'devine.general@duffle.com', 'Management', 'General Manager', 'ADMIN'),
+                ('emp-002', 'Tawanda Ndlovu', 'tawanda.n@duffle.com', 'IT', 'Lead Network Engineer', 'ADMIN'),
+                ('emp-003', 'Grace Shiri', 'grace.s@duffle.com', 'Finance', 'Finance Manager', 'EMPLOYEE'),
+                ('emp-004', 'Tanaka Moyo', 'tanaka.m@duffle.com', 'Engineering', 'Mining Engineer', 'EMPLOYEE'),
+            ('emp-005', 'Farai Chigora', 'farai.c@duffle.com', 'Logistics', 'Logistics Coordinator', 'EMPLOYEE');
 
             -- LOCATIONS
             INSERT OR IGNORE INTO locations (id, name, type)
@@ -347,7 +347,7 @@ impl Database {
             -- DOCUMENTS
             INSERT OR IGNORE INTO documents (id, title, content, category, author_id, tags, related_entity_type, related_entity_id, version, status)
             VALUES 
-                ('doc-001', 'IT Acceptable Use Policy', 'This policy outlines the acceptable use of IT resources at Bikita Minerals. All employees must adhere to these guidelines to ensure security and compliance.', 'POLICY', 'emp-001', '["policy", "security", "hr"]', NULL, NULL, '1.2', 'APPROVED'),
+                ('doc-001', 'IT Acceptable Use Policy', 'This policy outlines the acceptable use of IT resources at Duffle. All employees must adhere to these guidelines to ensure security and compliance.', 'POLICY', 'emp-001', '["policy", "security", "hr"]', NULL, NULL, '1.2', 'APPROVED'),
                 ('doc-002', 'Cisco Catalyst 9300 Configuration Guide', 'Standard configuration template for all new access switches deployed at the HQ or Mine Site.', 'MANUAL', 'emp-002', '["network", "cisco", "switch"]', 'ASSET', 'hw-net-001', '2.0', 'APPROVED'),
                 ('doc-003', 'Emergency Server Shutdown Procedure', 'Procedure for safely shutting down the main server room infrastructure at HQ during power anomalies. 1. Shut down VMs. 2. Shut down hypervisors. 3. Power off SAN.', 'PROCEDURE', 'emp-002', '["security", "server_room", "power"]', 'LOCATION', 'loc-hq-001', '1.0', 'APPROVED');
 

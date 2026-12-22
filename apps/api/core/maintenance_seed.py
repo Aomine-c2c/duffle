@@ -1,8 +1,8 @@
 """
-Bikita Minerals – IT Department Maintenance Plan seed data (47 preventive-maintenance activities).
+Duffle – IT Department Maintenance Plan seed data (47 preventive-maintenance activities).
 """
 
-BIKITA_MAINTENANCE_TASKS = [
+DUFFLE_MAINTENANCE_TASKS = [
     # Daily (9)
     ("D-01", "Daily", "Server room / data centre", "Check server-room environmental conditions",
      "Check temperature, humidity, cooling, airflow, water leaks, dust and physical access. Escalate abnormal readings or alarms.",

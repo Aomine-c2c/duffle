@@ -8,7 +8,7 @@ async function test() {
     "Show offline devices.",
     "Where is Camera 12?",
     "Which assets are in Power House?",
-    "Show every device connected to Bikita Main WiFi.",
+    "Show every device connected to Duffle Main WiFi.",
     "Generate inventory report.",
     "What is the weather?" // Unknown intent
   ];

@@ -6,7 +6,7 @@ import { apiFetch, getSavedApiBaseUrl, saveApiBaseUrl } from '@/lib/api';
 import { Server, Settings2, CheckCircle2, XCircle, Loader2, ArrowRight } from 'lucide-react';
 
 export default function LoginPage() {
-  const [email, setEmail] = useState('admin@bikitaminerals.com');
+  const [email, setEmail] = useState('admin@duffle.com');
   const [password, setPassword] = useState('password123');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
@@ -54,7 +54,7 @@ export default function LoginPage() {
   };
 
   const handleQuickFill = () => {
-    setEmail('admin@bikitaminerals.com');
+    setEmail('admin@duffle.com');
     setPassword('password123');
   };
 
@@ -73,7 +73,7 @@ export default function LoginPage() {
       if (res.ok) {
         const data = await res.json();
         setTestStatus('success');
-        setTestMessage(`Connected successfully (${data.service || 'Pulse API'} ${data.version || ''})`);
+        setTestMessage(`Connected successfully (${data.service || 'Duffle API'} ${data.version || ''})`);
       } else {
         setTestStatus('error');
         setTestMessage(`Server responded with status ${res.status}`);
@@ -101,7 +101,7 @@ export default function LoginPage() {
 
       <div className="w-full max-w-md glass rounded-2xl shadow-premium p-8 relative z-10 transition-all duration-500 hover:shadow-premium-hover">
         <div className="text-center mb-6">
-          <h1 className="text-3xl font-bold text-foreground text-gradient">Sign in to Pulse</h1>
+          <h1 className="text-3xl font-bold text-foreground text-gradient">Sign in to Duffle</h1>
           <p className="text-sm text-muted-foreground mt-2 font-medium">Enterprise IT Operations Platform</p>
         </div>
 
@@ -214,7 +214,7 @@ export default function LoginPage() {
               className="w-full px-4 py-2.5 bg-background/50 border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all duration-300"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@bikitaminerals.com"
+              placeholder="admin@duffle.com"
             />
           </div>
 

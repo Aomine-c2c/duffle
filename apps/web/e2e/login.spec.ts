@@ -6,10 +6,10 @@ test.describe('Login Flow', () => {
     await page.goto('http://localhost:3000/login');
     
     // Check if the title is correct
-    await expect(page).toHaveTitle(/Xiphos/i);
+    await expect(page).toHaveTitle(/Duffle/i);
     
     // Check if the login form elements are present
-    await expect(page.locator('h1')).toContainText('Sign in to Xiphos');
+    await expect(page.locator('h1')).toContainText('Sign in to Duffle');
     await expect(page.locator('input[type="email"]')).toBeVisible();
     await expect(page.locator('input[type="password"]')).toBeVisible();
     await expect(page.locator('button[type="submit"]')).toBeVisible();

@@ -333,7 +333,7 @@ export default function PublicHelpdeskPortal() {
                   Live
                 </span>
               </h1>
-              <p className="text-[11px] text-muted-foreground font-medium">BikitaIT Unified Academic & Campus IT Operations</p>
+              <p className="text-[11px] text-muted-foreground font-medium">Duffle Unified Academic & Campus IT Operations</p>
             </div>
           </div>
 
@@ -1238,7 +1238,7 @@ export default function PublicHelpdeskPortal() {
 
       {/* ── Footer ── */}
       <footer className="border-t border-border/40 bg-card/20 py-6 text-center text-xs text-muted-foreground">
-        <p>BikitaIT Infrastructure & Academic Operations · Emergency IT Hotline: +263 242 700000 · helpdesk@bikita.ac.zw</p>
+        <p>Duffle Infrastructure & Academic Operations · Emergency IT Hotline: +263 242 700000 · helpdesk@duffle.ac.zw</p>
       </footer>
     </div>
   );

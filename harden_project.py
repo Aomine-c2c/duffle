@@ -1,6 +1,6 @@
 from pathlib import Path
 import json
-root=Path(r'C:\Users\armut\404\BikitaIT')
+root=Path(r'C:\Users\armut\404\Duffle')
 # root scripts and safer workspace orchestration
 p=root/'package.json'; d=json.loads(p.read_text())
 d['scripts'].update({'lint':'npm run lint --workspaces --if-present','typecheck':'npm run typecheck --workspaces --if-present','test':'npm run test --workspaces --if-present','smoke':'node scripts/smoke-test.mjs'})
@@ -100,14 +100,14 @@ volumes:
 const response = await fetch(base, { signal: AbortSignal.timeout(10000) });
 if (!response.ok) throw new Error(`Preview returned ${response.status}`);
 const html = await response.text();
-if (!html.includes('Xiphos')) throw new Error('Expected product name was not rendered');
+if (!html.includes('Duffle')) throw new Error('Expected product name was not rendered');
 console.log(`Smoke test passed: ${base} (${response.status})`);
 """)
 (root/'apps/web/test').mkdir(exist_ok=True)
 (root/'apps/web/test/config.test.mjs').write_text("""import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
 test('frontend uses same-origin API by default', () => { const source=fs.readFileSync(new URL('../src/lib/api.ts', import.meta.url),'utf8'); assert.match(source, /NEXT_PUBLIC_API_URL \\|\\| '\\/api'/); assert.doesNotMatch(source, /localhost:3001/); });
 """)
-(root/'README.md').write_text("""# Xiphos IT Operations Platform
+(root/'README.md').write_text("""# Duffle IT Operations Platform
 
 A responsive IT operations platform for hardware assets, inventory, employees, locations, repairs, network discovery, reporting, and initial administrator setup. The monorepo uses Next.js 16/React 19 for the web UI, NestJS 11 for the REST API, Prisma 6 with PostgreSQL, and optional Redis infrastructure.
 

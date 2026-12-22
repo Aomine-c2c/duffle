@@ -71,7 +71,7 @@ erDiagram
 
 ## 3. Core Capabilities & User Experience
 
-### 1. Interactive 42U Rack Elevation Canvas ([`RackVisualizer.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/locations/RackVisualizer.tsx))
+### 1. Interactive 42U Rack Elevation Canvas ([`RackVisualizer.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/locations/RackVisualizer.tsx))
 
 - **Live 42U Vertical Grid**: Accurately renders 1U to 42U slots from top to bottom (with reversed U numbering convention: U42 top down to U1 bottom).
 - **Chassis Dimensional Rendering**:
@@ -84,7 +84,7 @@ erDiagram
   - Total rack electrical load calculated from real `power_draw_watts` values.
   - Circuit capacity limit gauge with dynamic visual warnings (Amber $\ge 80\%$, Red Alert $\ge 95\%$).
 
-### 2. High-Density Port Mapper & Cable Tracer ([`PortMatrixVisualizer.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/locations/PortMatrixVisualizer.tsx))
+### 2. High-Density Port Mapper & Cable Tracer ([`PortMatrixVisualizer.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/locations/PortMatrixVisualizer.tsx))
 
 - **Faceplate Grid**: 12/24/48-port RJ45, SFP+ (10G), and Fiber LC arrays.
 - **Click-to-Patch Wiring Flow**:

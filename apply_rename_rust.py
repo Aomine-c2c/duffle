@@ -1,13 +1,13 @@
 import os
 
-ROOT_DIR = r"c:\Users\armut\404\BikitaIT"
+ROOT_DIR = r"c:\Users\armut\404\Duffle"
 
 REPLACEMENTS = [
-    ("xiphos.log", "pulse.log"),
-    ("Xiphos IT Operations", "Pulse IT Operations"),
-    ("error while running xiphos", "error while running pulse"),
-    ("xiphos.db", "pulse.db"),
-    ("com.bikita.xiphos", "com.pulse.itops"),
+    ("duffle.log", "duffle.log"),
+    ("Duffle IT Operations", "Duffle IT Operations"),
+    ("error while running duffle", "error while running pulse"),
+    ("duffle.db", "duffle.db"),
+    ("com.duffle.duffle", "com.duffle.itops"),
 ]
 
 TARGET_FILES = [

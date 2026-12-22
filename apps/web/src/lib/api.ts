@@ -2,7 +2,7 @@
  
 
 /**
- * Pulse API Client
+ * Duffle API Client
  * Centralised fetch wrapper for all backend API calls.
  * In Tauri mode the sidecar picks a random port at startup — we resolve it
  * once via the `get_api_port` Tauri command and cache it for the session.
@@ -12,7 +12,7 @@
 
 export function getSavedApiBaseUrl(): string {
   if (typeof window !== 'undefined') {
-    const custom = localStorage.getItem('pulse_api_base_url');
+    const custom = localStorage.getItem('duffle_api_base_url');
     if (custom && custom.trim()) {
       return custom.trim().replace(/\/+$/, '');
     }
@@ -26,7 +26,7 @@ export function saveApiBaseUrl(url: string) {
     if (!cleanUrl.endsWith('/api')) {
       cleanUrl = `${cleanUrl}/api`;
     }
-    localStorage.setItem('pulse_api_base_url', cleanUrl);
+    localStorage.setItem('duffle_api_base_url', cleanUrl);
   }
 }
 

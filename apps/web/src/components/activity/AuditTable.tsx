@@ -89,7 +89,7 @@ export function AuditTable({ events, onSelectEvent }: AuditTableProps) {
                     <ShieldAlert className="w-4 h-4 text-primary" />
                     <span>{e.action || e.title || "PLATFORM_EVENT"}</span>
                   </td>
-                  <td className="px-5 py-3.5 font-mono text-muted-foreground">{e.user || e.actor || "admin@bikita.io"}</td>
+                  <td className="px-5 py-3.5 font-mono text-muted-foreground">{e.user || e.actor || "admin@duffle.io"}</td>
                   <td className="px-5 py-3.5">
                     <button
                       onClick={(ev) => handleCopyIp(ev, e.ip || "192.168.1.45")}

@@ -65,7 +65,7 @@ export function AIAssistantSidebar({ isOpen, onClose }: AIAssistantSidebarProps)
               <div className="w-8 h-8 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center">
                 <Sparkles className="w-4 h-4 text-primary" />
               </div>
-              <h2 className="text-sm font-bold text-foreground tracking-tight">Pulse AI</h2>
+              <h2 className="text-sm font-bold text-foreground tracking-tight">Duffle AI</h2>
             </div>
             <button onClick={onClose} className="p-2 text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors">
               <X className="w-4 h-4" />
@@ -166,7 +166,7 @@ export function AIAssistantSidebar({ isOpen, onClose }: AIAssistantSidebarProps)
               </button>
             </div>
             <p className="text-center text-[9px] text-muted-foreground mt-3 uppercase tracking-wider font-semibold">
-              Pulse AI uses advanced context analysis
+              Duffle AI uses advanced context analysis
             </p>
           </div>
 

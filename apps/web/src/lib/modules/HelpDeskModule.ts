@@ -1,7 +1,7 @@
 import { IModule } from '../core/types';
 
 export const HelpDeskModule: IModule = {
-  id: 'com.pulse.helpdesk',
+  id: 'com.duffle.helpdesk',
   name: 'Help Desk Module',
   version: '1.0.0',
   

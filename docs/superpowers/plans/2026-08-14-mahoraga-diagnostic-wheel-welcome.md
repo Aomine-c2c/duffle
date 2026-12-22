@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Transform `/welcome` ([`ParticleSplash.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/intro/ParticleSplash.tsx)) into a card-free 3D Mahoraga Operational Diagnostic Wheel where pressing ENTER or clicking the Wheel triggers an 8-spoke sequential rotation test across all BikitaIT v2.0 requirements before launching into the app.
+**Goal:** Transform `/welcome` ([`ParticleSplash.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/intro/ParticleSplash.tsx)) into a card-free 3D Mahoraga Operational Diagnostic Wheel where pressing ENTER or clicking the Wheel triggers an 8-spoke sequential rotation test across all Duffle v2.0 requirements before launching into the app.
 
 **Architecture:** Update 3D Canvas rendering loop, replace glassmorphic card containers with minimal HUD overlay, add 8-step rotation state and spoke illumination math, and wire real-time diagnostic checks to router navigation.
 
@@ -21,7 +21,7 @@
 
 **Files:**
 
-- Modify: [`apps/web/src/components/intro/ParticleSplash.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/intro/ParticleSplash.tsx)
+- Modify: [`apps/web/src/components/intro/ParticleSplash.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/intro/ParticleSplash.tsx)
 
 **Interfaces:**
 
@@ -49,7 +49,7 @@
             <ShieldCheck className="w-5 h-5" />
           </div>
           <div>
-            <h1 className="text-sm font-black text-foreground tracking-wider uppercase">BIKITA MINERALS</h1>
+            <h1 className="text-sm font-black text-foreground tracking-wider uppercase">DUFFLE</h1>
             <p className="text-xs text-muted-foreground font-semibold">IT Operations Platform v2.0</p>
           </div>
         </div>
@@ -115,7 +115,7 @@
 
 **Files:**
 
-- Modify: [`apps/web/src/components/intro/ParticleSplash.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/intro/ParticleSplash.tsx)
+- Modify: [`apps/web/src/components/intro/ParticleSplash.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/intro/ParticleSplash.tsx)
 
 **Interfaces:**
 

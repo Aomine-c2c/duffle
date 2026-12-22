@@ -4,8 +4,8 @@
 **Feature Area:** Welcome / Introduction Page (`/welcome`)  
 **Target Files:**
 
-- [`ParticleSplash.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/intro/ParticleSplash.tsx)
-- [`page.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/app/welcome/page.tsx)
+- [`ParticleSplash.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/intro/ParticleSplash.tsx)
+- [`page.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/app/welcome/page.tsx)
 
 ---
 

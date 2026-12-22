@@ -2,7 +2,7 @@
 
 ## Overview
 
-This specification details the architecture and implementation for upgrading the Settings & System Administration domain of BikitaIT into an Enterprise Management Suite, adhering strictly to the **zero-mock data policy**.
+This specification details the architecture and implementation for upgrading the Settings & System Administration domain of Duffle into an Enterprise Management Suite, adhering strictly to the **zero-mock data policy**.
 
 ---
 

@@ -38,7 +38,7 @@ interface HeaderProps {
 export function Header({ onToggleAI, isAIOpen, onMenuToggle, onStartTour }: HeaderProps = {}) {
   const pathname = usePathname();
   const routeMatch = ROUTE_CONFIG[pathname];
-  const pageLabel = routeMatch?.label ?? "Pulse";
+  const pageLabel = routeMatch?.label ?? "Duffle";
   const PageIcon = routeMatch?.icon ?? LayoutDashboard;
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const { user } = useAuth();
@@ -62,7 +62,7 @@ export function Header({ onToggleAI, isAIOpen, onMenuToggle, onStartTour }: Head
           <Menu className="w-5 h-5" />
         </button>
         <div className="hidden sm:flex items-center gap-2 bg-slate-50 px-2.5 py-1 rounded-lg border border-border/40 shadow-xs">
-           <span className="text-muted-foreground font-bold tracking-tight">PULSE</span>
+           <span className="text-muted-foreground font-bold tracking-tight">DUFFLE</span>
         </div>
         <ChevronRight className="w-4 h-4 text-muted-foreground/30" />
         <div 
@@ -120,7 +120,7 @@ export function Header({ onToggleAI, isAIOpen, onMenuToggle, onStartTour }: Head
               if (onStartTour) {
                 onStartTour();
               } else {
-                localStorage.removeItem("pulse_tour_completed");
+                localStorage.removeItem("duffle_tour_completed");
                 window.location.reload();
               }
             }}

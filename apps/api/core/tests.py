@@ -45,9 +45,9 @@ class SetupInitTests(TestCase):
         client = Client()
         payload = {
             "name": "Anesu Gono",
-            "email": "admin@bikitaminerals.com",
+            "email": "admin@duffle.com",
             "password": "Password123!",
-            "orgName": "Bikita Minerals"
+            "orgName": "Duffle"
         }
         resp = client.post(
             '/api/setup/initialize',
@@ -56,8 +56,8 @@ class SetupInitTests(TestCase):
         )
         self.assertEqual(resp.status_code, 200)
         self.assertTrue(resp.json().get('success'))
-        self.assertTrue(User.objects.filter(email="admin@bikitaminerals.com").exists())
-        self.assertTrue(Employee.objects.filter(email="admin@bikitaminerals.com").exists())
+        self.assertTrue(User.objects.filter(email="admin@duffle.com").exists())
+        self.assertTrue(Employee.objects.filter(email="admin@duffle.com").exists())
 
 
 class RepairTicketWorkflowTests(TestCase):
@@ -161,13 +161,13 @@ class DynamicRBACAndUserProvisioningTests(TestCase):
     def setUp(self):
         self.client = Client()
         self.super_user = User.objects.create_superuser(
-            username='superadmin', password='password123', email='superadmin@bikita.test'
+            username='superadmin', password='password123', email='superadmin@duffle.test'
         )
         self.student_user = User.objects.create_user(
-            username='student1', password='password123', email='student1@bikita.test'
+            username='student1', password='password123', email='student1@duffle.test'
         )
         Employee.objects.create(
-            user=self.student_user, name='Test Student', email='student1@bikita.test', role='STUDENT'
+            user=self.student_user, name='Test Student', email='student1@duffle.test', role='STUDENT'
         )
 
         # Login superadmin
@@ -190,7 +190,7 @@ class DynamicRBACAndUserProvisioningTests(TestCase):
         self.client.defaults['HTTP_AUTHORIZATION'] = f'Bearer {self.super_token}'
         payload = {
             'username': 'hod_cs',
-            'email': 'hod.cs@bikita.test',
+            'email': 'hod.cs@duffle.test',
             'password': 'StrongPassword123!',
             'name': 'Dr. Tariro Mapfumo',
             'role': 'HOD',
@@ -208,7 +208,7 @@ class DynamicRBACAndUserProvisioningTests(TestCase):
         self.client.defaults['HTTP_AUTHORIZATION'] = f'Bearer {self.student_token}'
         payload = {
             'username': 'attacker',
-            'email': 'attacker@bikita.test',
+            'email': 'attacker@duffle.test',
             'password': 'Password123!',
             'name': 'Attacker',
             'role': 'SUPER_ADMIN',
@@ -254,7 +254,7 @@ class PublicAnonymousTicketTests(TestCase):
             'category': 'Hardware',
             'priority': 'High',
             'reporter_name': 'Kudzi Moyo',
-            'reporter_email': 'kudzi.moyo@student.bikita.ac.zw',
+            'reporter_email': 'kudzi.moyo@student.duffle.ac.zw',
             'reporter_phone': '+263 77 123 4567',
             'location_details': 'Block B, Lab 3',
         }
@@ -296,7 +296,7 @@ class DatabaseBackupAndIntegrityTests(TestCase):
     def setUp(self):
         self.client = Client()
         self.super_user = User.objects.create_superuser(
-            username='admin_backup', password='password123', email='admin_backup@bikita.test'
+            username='admin_backup', password='password123', email='admin_backup@duffle.test'
         )
         resp = self.client.post(
             '/api/auth/login',
@@ -348,7 +348,7 @@ class NetworkScannerAndHealthPollingTests(TestCase):
     def setUp(self):
         self.client = Client()
         self.super_user = User.objects.create_superuser(
-            username='net_admin', password='password123', email='net_admin@bikita.test'
+            username='net_admin', password='password123', email='net_admin@duffle.test'
         )
         resp = self.client.post(
             '/api/auth/login',
@@ -579,7 +579,7 @@ class OperationsAndTaskAutomationTests(TestCase):
     def setUp(self):
         self.client = Client()
         self.super_user = User.objects.create_superuser(
-            username='admin_ops', password='password123', email='admin_ops@bikita.test'
+            username='admin_ops', password='password123', email='admin_ops@duffle.test'
         )
         resp = self.client.post(
             '/api/auth/login',
@@ -590,7 +590,7 @@ class OperationsAndTaskAutomationTests(TestCase):
         self.auth_headers = {'HTTP_AUTHORIZATION': f'Bearer {self.token}'}
 
         self.loc = Location.objects.create(name="HQ DataCenter", type="BUILDING")
-        self.emp = Employee.objects.create(name="Tinashe Chirwa", email="tinashe@bikita.ac.zw")
+        self.emp = Employee.objects.create(name="Tinashe Chirwa", email="tinashe@duffle.ac.zw")
         self.asset_1 = Asset.objects.create(name="Latitude 7420", serial_number="LAT-001", status="ACTIVE")
         self.asset_2 = Asset.objects.create(name="ThinkPad T14", serial_number="TP-002", status="ACTIVE")
 
@@ -666,7 +666,7 @@ class EnterpriseSettingsSuiteTests(TestCase):
     def setUp(self):
         self.client = Client()
         self.super_user = User.objects.create_superuser(
-            username='admin_settings', password='password123', email='admin_settings@bikita.test'
+            username='admin_settings', password='password123', email='admin_settings@duffle.test'
         )
         resp = self.client.post(
             '/api/auth/login',
@@ -712,8 +712,8 @@ class EnterpriseSettingsSuiteTests(TestCase):
         email_payload = {
             "smtp_server": "127.0.0.1",
             "smtp_port": 25,
-            "sender_email": "alerts@bikita.ac.zw",
-            "recipient_email": "admin@bikita.ac.zw",
+            "sender_email": "alerts@duffle.ac.zw",
+            "recipient_email": "admin@duffle.ac.zw",
             "use_tls": False
         }
         email_resp = self.client.post(
@@ -732,7 +732,7 @@ class PortalSuiteTests(TestCase):
     def setUp(self):
         self.client = Client()
         self.technician_user = User.objects.create_superuser(
-            username='tech_portal', password='password123', email='tech_portal@bikita.test'
+            username='tech_portal', password='password123', email='tech_portal@duffle.test'
         )
         resp = self.client.post(
             '/api/auth/login',
@@ -830,7 +830,7 @@ class NOCAndTopologySuiteTests(TestCase):
     def setUp(self):
         self.client = Client()
         self.super_user = User.objects.create_superuser(
-            username='admin_noc', password='password123', email='admin_noc@bikita.test'
+            username='admin_noc', password='password123', email='admin_noc@duffle.test'
         )
         resp = self.client.post(
             '/api/auth/login',

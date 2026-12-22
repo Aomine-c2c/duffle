@@ -1,5 +1,5 @@
 /**
- * Pulse Tauri IPC Client
+ * Duffle Tauri IPC Client
  * 
  * In Tauri desktop mode, calls the bundled NestJS sidecar via HTTP.
  * Falls back to the NestJS HTTP API when running in a browser (dev mode).

@@ -3,13 +3,13 @@
 **Date:** 2026-08-14  
 **Feature Area:** UI Design System & Neutral Color Alignment  
 **Target Files:**
-- [`GuidedTour.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/tutorial/GuidedTour.tsx)
-- [`Header.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/layout/Header.tsx)
-- [`SoftwareAIOptimizer.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/software/SoftwareAIOptimizer.tsx)
-- [`TicketDrawer.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/service-desk/TicketDrawer.tsx)
-- [`DiscoveryStagingTable.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/network/DiscoveryStagingTable.tsx)
-- [`ConnectionFormModal.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/network/ConnectionFormModal.tsx)
-- [`AIAssistantSidebar.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/layout/AIAssistantSidebar.tsx)
+- [`GuidedTour.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/tutorial/GuidedTour.tsx)
+- [`Header.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/layout/Header.tsx)
+- [`SoftwareAIOptimizer.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/software/SoftwareAIOptimizer.tsx)
+- [`TicketDrawer.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/service-desk/TicketDrawer.tsx)
+- [`DiscoveryStagingTable.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/network/DiscoveryStagingTable.tsx)
+- [`ConnectionFormModal.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/network/ConnectionFormModal.tsx)
+- [`AIAssistantSidebar.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/layout/AIAssistantSidebar.tsx)
 
 ---
 

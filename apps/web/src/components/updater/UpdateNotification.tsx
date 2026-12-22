@@ -123,7 +123,7 @@ export function UpdateNotification() {
                   ? progress !== null
                     ? `Downloading… ${progress}%`
                     : "Preparing download…"
-                  : update.body || "A new version of Pulse is ready to install."}
+                  : update.body || "A new version of Duffle is ready to install."}
               </p>
             </div>
 

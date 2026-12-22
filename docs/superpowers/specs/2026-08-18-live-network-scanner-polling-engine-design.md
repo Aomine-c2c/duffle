@@ -77,7 +77,7 @@ sequenceDiagram
 
 ---
 
-## 3. Data Model Enhancements ([`core/models.py`](file:///c:/Users/armut/404/BikitaIT/apps/api/core/models.py))
+## 3. Data Model Enhancements ([`core/models.py`](file:///c:/Users/armut/404/Duffle/apps/api/core/models.py))
 
 ```python
 class NetworkDevice(models.Model):
@@ -108,16 +108,16 @@ class NetworkDevice(models.Model):
 
 ---
 
-## 5. UI Components & Experience ([`apps/web/src/app/network/page.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/app/network/page.tsx))
+## 5. UI Components & Experience ([`apps/web/src/app/network/page.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/app/network/page.tsx))
 
 1. **Subnet Discovery Modal & Live Terminal Log**:
    - Subnet CIDR input with smart defaults (e.g. `192.168.1.0/24`, `10.0.0.0/24`).
    - Radial animated radar scanner with real-time percentage bar and found host chips.
-2. **Interactive Staging Table ([`DiscoveryStagingTable.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/network/DiscoveryStagingTable.tsx))**:
+2. **Interactive Staging Table ([`DiscoveryStagingTable.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/network/DiscoveryStagingTable.tsx))**:
    - Lists staged devices with detected vendor logo/badge, IP, MAC, open ports, and inferred device category.
    - Action dropdown: "Promote to Hardware Asset" or "Ignore/Dismiss".
 3. **Live Latency & Outage Indicators in Network Topology**:
-   - Pulse animations on switches and routers showing live latency (e.g. `1.4ms`, `28ms`, `OFFLINE`).
+   - Duffle animations on switches and routers showing live latency (e.g. `1.4ms`, `28ms`, `OFFLINE`).
    - Direct link to active Outage Ticket if device status is `OFFLINE`.
 
 ---

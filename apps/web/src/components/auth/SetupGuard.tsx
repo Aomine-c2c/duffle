@@ -40,7 +40,7 @@ export function SetupGuard({ children }: { children: React.ReactNode }) {
         }
 
         // Check if client setup has been performed on this device
-        const isClientSetupCompleted = typeof window !== "undefined" && localStorage.getItem("pulse_client_setup_completed") === "true";
+        const isClientSetupCompleted = typeof window !== "undefined" && localStorage.getItem("duffle_client_setup_completed") === "true";
 
         if (pathname === "/setup") {
           setState("ready");
@@ -63,7 +63,7 @@ export function SetupGuard({ children }: { children: React.ReactNode }) {
       } catch (__err) {
         if (!active) return;
         // If API is unreachable and setup not completed, route to /setup to configure server
-        const isClientSetupCompleted = typeof window !== "undefined" && localStorage.getItem("pulse_client_setup_completed") === "true";
+        const isClientSetupCompleted = typeof window !== "undefined" && localStorage.getItem("duffle_client_setup_completed") === "true";
         if (!isClientSetupCompleted && pathname !== "/setup" && !pathname.startsWith("/portal")) {
           router.replace("/setup");
           return;

@@ -3,8 +3,8 @@
 **Date:** 2026-08-14  
 **Feature Area:** Network Scanner & Device Discovery  
 **Target Components:**
-- Frontend: [`NetworkScannerModal.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/network/NetworkScannerModal.tsx), [`DiscoveryStagingTable.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/network/DiscoveryStagingTable.tsx), [`api.ts`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/lib/api.ts)
-- Backend: [`network.py`](file:///c:/Users/armut/404/BikitaIT/apps/api/core/routers/network.py), Network Scanner Engine Service
+- Frontend: [`NetworkScannerModal.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/network/NetworkScannerModal.tsx), [`DiscoveryStagingTable.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/network/DiscoveryStagingTable.tsx), [`api.ts`](file:///c:/Users/armut/404/Duffle/apps/web/src/lib/api.ts)
+- Backend: [`network.py`](file:///c:/Users/armut/404/Duffle/apps/api/core/routers/network.py), Network Scanner Engine Service
 
 ---
 

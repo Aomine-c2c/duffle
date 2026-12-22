@@ -142,8 +142,8 @@ export default function SettingsPage() {
 
   const [settings, setSettings] = useState({
     general: {
-      orgName: "BikitaIT Infrastructure",
-      platformName: "Pulse IT Ops",
+      orgName: "Duffle Infrastructure",
+      platformName: "Duffle IT Ops",
       defaultCurrency: "USD ($)",
       timezone: "Africa/Harare",
       language: "en",
@@ -163,8 +163,8 @@ export default function SettingsPage() {
       smsAlerts: false,
       smtpServer: "127.0.0.1",
       smtpPort: 587,
-      alertEmailSender: "alerts@bikita.ac.zw",
-      alertRecipient: "admin@bikita.ac.zw",
+      alertEmailSender: "alerts@duffle.ac.zw",
+      alertRecipient: "admin@duffle.ac.zw",
       useTls: true,
       slackWebhook: "",
     },

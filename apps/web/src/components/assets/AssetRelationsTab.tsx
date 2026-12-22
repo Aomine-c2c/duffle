@@ -10,7 +10,7 @@ export function AssetRelationsTab({ asset }: { asset: any }) {
     <div className="p-4 sm:p-8 space-y-8">
       <div className="text-center mb-8">
         <h2 className="text-xl font-bold tracking-tight">Asset Ecosystem</h2>
-        <p className="text-sm text-muted-foreground mt-1">Interconnected relationships across the Pulse platform.</p>
+        <p className="text-sm text-muted-foreground mt-1">Interconnected relationships across the Duffle platform.</p>
       </div>
 
       <div className="max-w-3xl mx-auto relative">

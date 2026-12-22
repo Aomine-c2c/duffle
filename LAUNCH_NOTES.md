@@ -1,14 +1,14 @@
-# Pulse IT Operations - Launch Notes (Beta)
+# Duffle IT Operations - Launch Notes (Beta)
 
 ## Deployment Instructions
 
-Welcome to the beta release of Pulse IT Operations. The application is distributed as a standalone Desktop executable (packaged via Tauri).
+Welcome to the beta release of Duffle IT Operations. The application is distributed as a standalone Desktop executable (packaged via Tauri).
 
 ### Installation Steps (Windows)
 1. Navigate to the `apps/web/src-tauri/target/release/bundle/msi` or `nsis` directory after the build completes.
-2. Locate the installer executable (e.g., `Pulse_0.2.0_x64_en-US.msi` or similar installer).
+2. Locate the installer executable (e.g., `Duffle_0.2.0_x64_en-US.msi` or similar installer).
 3. Run the installer and follow the standard installation prompts.
-4. Launch "Pulse IT Operations" from your Start Menu.
+4. Launch "Duffle IT Operations" from your Start Menu.
 
 **Note:** This is an unsigned testing build. Windows SmartScreen may prompt you with an "Unrecognized app" warning. You will need to click "More info" -> "Run anyway" to install it.
 

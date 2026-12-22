@@ -12,7 +12,7 @@ Set-Location $RootDir
 
 $Version = (Get-Content "$RootDir\VERSION" -Raw).Trim()
 Write-Host "============================================================" -ForegroundColor Cyan
-Write-Host "   PULSE ENTERPRISE HARDENED RELEASE BUILD: v$Version" -ForegroundColor Cyan
+Write-Host "   DUFFLE ENTERPRISE HARDENED RELEASE BUILD: v$Version" -ForegroundColor Cyan
 Write-Host "============================================================" -ForegroundColor Cyan
 
 # 1. Verify and Bump/Sync Version Stamps

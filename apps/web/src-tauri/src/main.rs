@@ -267,16 +267,16 @@ fn main() {
                 .expect("failed to initialize maintenance store");
             app.manage(maint_store);
 
-            let log_file_path = app_dir.join("pulse.log");
+            let log_file_path = app_dir.join("duffle.log");
             let _ = WriteLogger::init(
                 LevelFilter::Info,
                 Config::default(),
                 File::options().create(true).append(true).open(log_file_path)?
             );
-            log::info!("Starting Pulse IT Operations...");
+            log::info!("Starting Duffle IT Operations...");
 
             Ok(())
         })
         .run(tauri::generate_context!())
-        .expect("error while running pulse");
+        .expect("error while running duffle");
 }

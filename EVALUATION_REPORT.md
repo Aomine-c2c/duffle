@@ -1,4 +1,4 @@
-# BikitaIT Codebase Evaluation Report
+# Duffle Codebase Evaluation Report
 **Date:** July 16, 2026  
 **Scope:** Full-stack analysis (NestJS API + Next.js Frontend)  
 **Severity Classification:** CRITICAL | HIGH | MEDIUM | LOW
@@ -7,7 +7,7 @@
 
 ## Executive Summary
 
-The BikitaIT project shows a **solid architectural foundation** but suffers from **critical performance bottlenecks**, **type safety issues**, and **incomplete service implementations**. Key findings:
+The Duffle project shows a **solid architectural foundation** but suffers from **critical performance bottlenecks**, **type safety issues**, and **incomplete service implementations**. Key findings:
 
 - ⚠️ **5 CRITICAL issues** - Must fix immediately (N+1 queries, incomplete services, type casting)
 - 🔴 **8 HIGH issues** - Major quality/performance concerns

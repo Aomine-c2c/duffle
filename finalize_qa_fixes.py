@@ -1,5 +1,5 @@
 from pathlib import Path
-p=Path(r'C:\Users\armut\404\BikitaIT')
+p=Path(r'C:\Users\armut\404\Duffle')
 
 def write(rel,s):
     x=p/rel; x.parent.mkdir(parents=True,exist_ok=True); x.write_text(s,encoding='utf-8')
@@ -37,7 +37,7 @@ export function SetupGuard({ children }: { children: React.ReactNode }) {
     return () => { active=false; };
   }, [pathname, router]);
   if(state === "ready") return <>{children}</>;
-  if(state === "unavailable") return <main className="min-h-screen grid place-items-center p-6 bg-slate-50"><section role="alert" className="max-w-lg rounded-xl border bg-white p-8 text-center shadow-sm"><h1 className="text-xl font-bold">Service temporarily unavailable</h1><p className="mt-3 text-sm text-muted-foreground">Xiphos could not securely verify system initialization. Access is denied until the API and database are healthy.</p><button className="mt-5 rounded-md bg-primary px-4 py-2 text-sm text-white" onClick={() => location.reload()}>Retry</button></section></main>;
+  if(state === "unavailable") return <main className="min-h-screen grid place-items-center p-6 bg-slate-50"><section role="alert" className="max-w-lg rounded-xl border bg-white p-8 text-center shadow-sm"><h1 className="text-xl font-bold">Service temporarily unavailable</h1><p className="mt-3 text-sm text-muted-foreground">Duffle could not securely verify system initialization. Access is denied until the API and database are healthy.</p><button className="mt-5 rounded-md bg-primary px-4 py-2 text-sm text-white" onClick={() => location.reload()}>Retry</button></section></main>;
   return <main className="min-h-screen grid place-items-center" aria-live="polite"><p>Verifying secure initialization…</p></main>;
 }
 ''')

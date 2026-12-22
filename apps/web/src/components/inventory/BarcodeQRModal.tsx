@@ -54,7 +54,7 @@ export function BarcodeQRModal({ isOpen, onClose, item }: BarcodeQRModalProps) {
 
           {/* Printable Label Badge Card */}
           <div className="bg-white text-slate-900 border-2 border-dashed border-slate-300 rounded-2xl p-5 text-center shadow-inner flex flex-col items-center space-y-3">
-            <span className="text-[10px] font-black uppercase tracking-widest text-slate-400">PULSE INVENTORY TAG</span>
+            <span className="text-[10px] font-black uppercase tracking-widest text-slate-400">DUFFLE INVENTORY TAG</span>
 
             {/* QR Code Graphic */}
             <div className="w-32 h-32 bg-slate-900 rounded-xl p-2.5 flex items-center justify-center shadow-md relative group">

@@ -2,7 +2,7 @@
 
 ## Overview
 
-This specification details the architecture, data models, and user experience for the upgraded **Student & Staff Self-Service Portal** of BikitaIT. The design strictly adheres to the **zero-mock data policy**, integrating real Django database models, live network diagnostic probes, equipment loan reservation workflows, and predictive self-resolution knowledge bases.
+This specification details the architecture, data models, and user experience for the upgraded **Student & Staff Self-Service Portal** of Duffle. The design strictly adheres to the **zero-mock data policy**, integrating real Django database models, live network diagnostic probes, equipment loan reservation workflows, and predictive self-resolution knowledge bases.
 
 ---
 

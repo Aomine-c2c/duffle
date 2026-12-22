@@ -1,4 +1,4 @@
-name: Xiphos DevOps Pipeline
+name: Duffle DevOps Pipeline
 
 on:
   push:
@@ -127,7 +127,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/${{ github.repository }}/xiphos-web
+          images: ghcr.io/${{ github.repository }}/duffle-web
           
       - name: Build and Push Docker Image
         uses: docker/build-push-action@v5
@@ -171,7 +171,7 @@ jobs:
       - name: Upload Windows Installers
         uses: actions/upload-artifact@v4
         with:
-          name: xiphos-windows-installers
+          name: duffle-windows-installers
           path: |
             apps/web/src-tauri/target/release/bundle/msi/*.msi
             apps/web/src-tauri/target/release/bundle/nsis/*.exe
@@ -190,7 +190,7 @@ jobs:
       - name: Download Windows Artifacts
         uses: actions/download-artifact@v4
         with:
-          name: xiphos-windows-installers
+          name: duffle-windows-installers
           path: ./artifacts
           
       - name: Create GitHub Release

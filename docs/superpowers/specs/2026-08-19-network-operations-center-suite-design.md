@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **Network Operations Center (NOC) & Topology Suite** upgrades BikitaIT into an enterprise network management and monitoring platform. It delivers automated CIDR subnet scanning with multi-protocol signature port probing, high-priority rogue device intrusion defense, an interactive visual topology canvas, and physical 24/48-port switch faceplate matrices with real-time port telemetry.
+The **Network Operations Center (NOC) & Topology Suite** upgrades Duffle into an enterprise network management and monitoring platform. It delivers automated CIDR subnet scanning with multi-protocol signature port probing, high-priority rogue device intrusion defense, an interactive visual topology canvas, and physical 24/48-port switch faceplate matrices with real-time port telemetry.
 
 Strictly adhering to the **zero-mock data policy**, all network devices, switch ports, topology links, and scan results are queried from and persisted to the real Django database and live OS network sockets.
 

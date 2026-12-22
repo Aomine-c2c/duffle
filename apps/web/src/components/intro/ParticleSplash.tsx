@@ -253,7 +253,7 @@ export function ParticleSplash() {
             <ShieldCheck className="w-5.5 h-5.5" />
           </div>
           <div>
-            <h1 className="text-sm font-black text-white tracking-wider uppercase">BIKITA MINERALS</h1>
+            <h1 className="text-sm font-black text-white tracking-wider uppercase">DUFFLE</h1>
             <p className="text-xs text-slate-400 font-semibold">IT Operations Platform v2.0</p>
           </div>
         </div>

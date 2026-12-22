@@ -19,8 +19,8 @@ class UserSession:
         if not ua:
             return "Web Client"
         ua_lower = ua.lower()
-        if "tauri" in ua_lower or "pulse-desktop" in ua_lower:
-            return "Pulse Desktop (Tauri)"
+        if "tauri" in ua_lower or "duffle-desktop" in ua_lower:
+            return "Duffle Desktop (Tauri)"
         if "windows" in ua_lower:
             return "Windows Desktop"
         if "macintosh" in ua_lower or "mac os" in ua_lower:

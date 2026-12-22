@@ -4,6 +4,7 @@ import type {
   NetworkDevice,
   Ticket,
 } from "./api";
+import { summarizeInventoryWasm } from "./duffleWasm";
 
 export interface ExcelColumn {
   header: string;
@@ -21,7 +22,7 @@ export function downloadExcelSpreadsheet(
   rows: Record<string, unknown>[],
   summaryCards?: Record<string, string | number>,
   filename: string = "export",
-  orgName: string = "BIKITA IT OPERATIONS"
+  orgName: string = "DUFFLE IT OPERATIONS"
 ) {
   const dateStr = new Date().toLocaleDateString("en-US", {
     year: "numeric",
@@ -130,7 +131,7 @@ export function printTableSheet(
   columns: ExcelColumn[],
   rows: Record<string, unknown>[],
   summaryCards?: Record<string, string | number>,
-  orgName: string = "BIKITA IT OPERATIONS"
+  orgName: string = "DUFFLE IT OPERATIONS"
 ) {
   const dateStr = new Date().toLocaleDateString("en-US", {
     year: "numeric",
@@ -513,7 +514,25 @@ const inventoryColumns: ExcelColumn[] = [
   { header: "Unit Cost", key: "unitCost" },
 ];
 
-export function exportInventoryExcel(items: InventoryItem[], orgName?: string) {
+async function inventorySummary(items: InventoryItem[]) {
+  const wasm = await summarizeInventoryWasm(items as unknown as Array<Record<string, unknown>>);
+  if (wasm) {
+    return {
+      "Total Item Types": wasm.item_types,
+      "Total Units": wasm.total_units,
+      "Low Stock Alerts": wasm.low_stock,
+    };
+  }
+  const totalQty = items.reduce((acc, i) => acc + (i.quantity || 0), 0);
+  const lowStock = items.filter((i) => i.quantity <= i.minStock).length;
+  return {
+    "Total Item Types": items.length,
+    "Total Units": totalQty,
+    "Low Stock Alerts": lowStock,
+  };
+}
+
+export async function exportInventoryExcel(items: InventoryItem[], orgName?: string) {
   const rows = items.map((i) => ({
     name: i.name,
     sku: i.sku || "-",
@@ -525,20 +544,19 @@ export function exportInventoryExcel(items: InventoryItem[], orgName?: string) {
     unitCost: i.unitCost ? `$${Number(i.unitCost).toFixed(2)}` : "$0.00",
   }));
 
-  const totalQty = items.reduce((acc, i) => acc + (i.quantity || 0), 0);
-  const lowStock = items.filter((i) => i.quantity <= i.minStock).length;
+  const summary = await inventorySummary(items);
 
   downloadExcelSpreadsheet(
     "Consumables & Inventory Stock Roster",
     inventoryColumns,
     rows,
-    { "Total Item Types": items.length, "Total Units": totalQty, "Low Stock Alerts": lowStock },
+    summary,
     "inventory_stock_roster",
     orgName
   );
 }
 
-export function printInventorySheet(items: InventoryItem[], orgName?: string) {
+export async function printInventorySheet(items: InventoryItem[], orgName?: string) {
   const rows = items.map((i) => ({
     name: i.name,
     sku: i.sku || "-",
@@ -550,14 +568,13 @@ export function printInventorySheet(items: InventoryItem[], orgName?: string) {
     unitCost: i.unitCost ? `$${Number(i.unitCost).toFixed(2)}` : "$0.00",
   }));
 
-  const totalQty = items.reduce((acc, i) => acc + (i.quantity || 0), 0);
-  const lowStock = items.filter((i) => i.quantity <= i.minStock).length;
+  const summary = await inventorySummary(items);
 
   printTableSheet(
     "Consumables & Inventory Stock Roster",
     inventoryColumns,
     rows,
-    { "Total Item Types": items.length, "Total Units": totalQty, "Low Stock Alerts": lowStock },
+    summary,
     orgName
   );
 }

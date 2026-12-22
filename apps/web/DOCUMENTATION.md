@@ -1,8 +1,8 @@
-# Pulse IT Operations Platform — Enterprise System Documentation
+# Duffle IT Operations Platform — Enterprise System Documentation
 
 ## 1. System Overview & Architecture
 
-Pulse is an enterprise-grade IT Operations & Asset Management platform built with a high-performance desktop-first architecture. It combines native desktop speed and offline capability with modern web UI standards.
+Duffle is an enterprise-grade IT Operations & Asset Management platform built with a high-performance desktop-first architecture. It combines native desktop speed and offline capability with modern web UI standards.
 
 ### High-Level Architecture Diagram
 
@@ -156,7 +156,7 @@ export const ticketsApi = {
 
 ## 4. Authentication
 
-Pulse provides dual-mode authentication:
+Duffle provides dual-mode authentication:
 1. **Desktop Direct Auth**: Authenticates directly against the embedded SQLite database using Rust `bcrypt` verification.
 2. **Web API Token Auth**: Issues JWT tokens stored securely in `sessionStorage` / `localStorage`.
 
@@ -234,8 +234,8 @@ This produces native binaries in `src-tauri/target/release/bundle/`:
 Build and run via Docker:
 
 ```bash
-docker build -t pulse-web .
-docker run -p 3000:3000 pulse-web
+docker build -t duffle-web .
+docker run -p 3000:3000 duffle-web
 ```
 
 ---
@@ -243,7 +243,7 @@ docker run -p 3000:3000 pulse-web
 ## 9. Configuration Files
 
 - `next.config.ts`: Configured with `output: 'export'`, `optimizePackageImports` for tree-shaking `lucide-react`, `recharts`, and `framer-motion`.
-- `src-tauri/Cargo.toml`: Package configuration with `default-run = "pulse"`.
+- `src-tauri/Cargo.toml`: Package configuration with `default-run = "duffle"`.
 - `eslint.config.mjs`: ESLint v9 flat config with `globalIgnores`.
 
 ---
@@ -255,7 +255,7 @@ Create `.env.production.local` for custom deployments:
 | Variable | Default Value | Description |
 | :--- | :--- | :--- |
 | `NEXT_PUBLIC_API_URL` | `/api` | Base URL for REST API calls |
-| `DATABASE_URL` | `./pulse.db` | SQLite database file location |
+| `DATABASE_URL` | `./duffle.db` | SQLite database file location |
 | `NODE_ENV` | `production` | Deployment environment mode |
 
 ---
@@ -308,7 +308,7 @@ PRAGMA integrity_check;
 
 | Issue | Root Cause | Solution |
 | :--- | :--- | :--- |
-| `cargo run error 101` | Multiple Rust binaries detected | Ensure `default-run = "pulse"` is present in `src-tauri/Cargo.toml` |
+| `cargo run error 101` | Multiple Rust binaries detected | Ensure `default-run = "duffle"` is present in `src-tauri/Cargo.toml` |
 | Next.js Static Export Error | Dynamic `[id]` route in `app/` | Convert dynamic route to query-based inline panel or supply `generateStaticParams()` |
 | Database Lock Error | Concurrent write locks in SQLite | Ensure WAL mode is active (`PRAGMA journal_mode = WAL`) |
 

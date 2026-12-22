@@ -4,8 +4,8 @@
 **Feature Area:** Welcome / Introduction Page (`/welcome`)  
 **Target Files:**
 
-- [`ParticleSplash.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/components/intro/ParticleSplash.tsx)
-- [`page.tsx`](file:///c:/Users/armut/404/BikitaIT/apps/web/src/app/welcome/page.tsx)
+- [`ParticleSplash.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/components/intro/ParticleSplash.tsx)
+- [`page.tsx`](file:///c:/Users/armut/404/Duffle/apps/web/src/app/welcome/page.tsx)
 
 ---
 
@@ -13,7 +13,7 @@
 
 Transform the welcome page into a minimalist, card-free 3D interactive experience. The focal point is a 3D 8-Handled Divine General Wheel (Mahoraga Wheel) rendered on a high-contrast monochrome canvas.
 
-When initialized (via click or `ENTER` key), the wheel undergoes a 8-step sequential rotation. Each rotation click runs a live diagnostic check against the 8 core operational requirements of BikitaIT v2.0, illuminating handle knobs upon verification before launching into the application.
+When initialized (via click or `ENTER` key), the wheel undergoes a 8-step sequential rotation. Each rotation click runs a live diagnostic check against the 8 core operational requirements of Duffle v2.0, illuminating handle knobs upon verification before launching into the application.
 
 ---
 
@@ -44,7 +44,7 @@ When initialized (via click or `ENTER` key), the wheel undergoes a 8-step sequen
 
 1. **Idle State**:
    - Continuous gentle 3D wobble/tilt.
-   - Text overlay: "BIKITA MINERALS • IT OPERATIONS v2.0" and "Press ENTER or Click Wheel to Initialize Adaptation".
+   - Text overlay: "DUFFLE • IT OPERATIONS v2.0" and "Press ENTER or Click Wheel to Initialize Adaptation".
 2. **Sequential Diagnostic Spin**:
    - Triggers on click or `ENTER` / `SPACE` keydown.
    - Rotates `Math.PI / 4` (45°) per step across 8 steps (interval ~120ms per click).

@@ -13,6 +13,6 @@ test('Settings page should render', async ({ page }) => {
   await page.waitForLoadState('networkidle');
   await expect(page.locator('text=General Settings')).toBeVisible({ timeout: 10000 }).catch(() => {
     // If it redirects to login, check for login form
-    return expect(page.getByRole('heading', { name: 'Sign in to Pulse' })).toBeVisible();
+    return expect(page.getByRole('heading', { name: 'Sign in to Duffle' })).toBeVisible();
   });
 });

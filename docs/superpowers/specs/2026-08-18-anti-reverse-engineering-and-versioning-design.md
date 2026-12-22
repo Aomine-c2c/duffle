@@ -9,7 +9,7 @@
 ## 1. System Goals & Protection Matrix
 
 1. **Zero-Bytecode Backend Immunity**:
-   - Compile Python/Django into native C++ machine-code binaries (`bikita_core.exe`) using **Nuitka**.
+   - Compile Python/Django into native C++ machine-code binaries (`duffle_core.exe`) using **Nuitka**.
    - Strip all `.py` source and `.pyc` files from distribution packages so standard decompilers (`uncompyle6`, `pycdc`, `decompyle++`) fail completely.
 
 2. **Single-Source Semantic Versioning (SemVer)**:
@@ -57,7 +57,7 @@ graph TD
     subgraph 3. Backend Native Compilation
         DjangoSource["apps/api Core & Routers"]
         NuitkaTranspiler["Nuitka C++ Transpiler (--lto=yes, --standalone)"]
-        NativeBackendExe["bikita_core.exe (Native C++ Machine Code)"]
+        NativeBackendExe["duffle_core.exe (Native C++ Machine Code)"]
         DjangoSource --> NuitkaTranspiler --> NativeBackendExe
     end
 
@@ -65,7 +65,7 @@ graph TD
         RustCore["Tauri Core (src-tauri)"]
         AntiDebug["Win32 IsDebuggerPresent() Hook"]
         FatLTO["Fat LTO + Symbol Strip + Panic Abort"]
-        FinalInstaller["Pulse_Setup.exe (NSIS/MSI Installer)"]
+        FinalInstaller["Duffle_Setup.exe (NSIS/MSI Installer)"]
         SWCMangle --> RustCore
         NativeBackendExe --> RustCore
         RustCore --> AntiDebug --> FatLTO --> FinalInstaller
@@ -76,7 +76,7 @@ graph TD
 
 ## 3. Detailed Component Specifications
 
-### 1. Semantic Versioning Script ([`scripts/bump_version.js`](file:///c:/Users/armut/404/BikitaIT/scripts/bump_version.js))
+### 1. Semantic Versioning Script ([`scripts/bump_version.js`](file:///c:/Users/armut/404/Duffle/scripts/bump_version.js))
 - Reads current version from `VERSION`.
 - Computes next SemVer (`patch`, `minor`, `major`).
 - Synchronously updates `package.json`, `tauri.conf.json`, `Cargo.toml`, and creates/updates `apps/api/core/version.py`.
@@ -90,7 +90,7 @@ graph TD
   }
   ```
 
-### 2. Rust Cargo Hardening ([`apps/web/src-tauri/Cargo.toml`](file:///c:/Users/armut/404/BikitaIT/apps/web/src-tauri/Cargo.toml))
+### 2. Rust Cargo Hardening ([`apps/web/src-tauri/Cargo.toml`](file:///c:/Users/armut/404/Duffle/apps/web/src-tauri/Cargo.toml))
 ```toml
 [profile.release]
 opt-level = 3
@@ -101,7 +101,7 @@ strip = "symbols"
 incremental = false
 ```
 
-### 3. Anti-Debug Hook in Rust Entrypoint ([`apps/web/src-tauri/src/main.rs`](file:///c:/Users/armut/404/BikitaIT/apps/web/src-tauri/src/main.rs))
+### 3. Anti-Debug Hook in Rust Entrypoint ([`apps/web/src-tauri/src/main.rs`](file:///c:/Users/armut/404/Duffle/apps/web/src-tauri/src/main.rs))
 ```rust
 #[cfg(target_os = "windows")]
 fn enforce_anti_debug() {
@@ -114,7 +114,7 @@ fn enforce_anti_debug() {
 }
 ```
 
-### 4. Next.js Production Hardening ([`apps/web/next.config.ts`](file:///c:/Users/armut/404/BikitaIT/apps/web/next.config.ts))
+### 4. Next.js Production Hardening ([`apps/web/next.config.ts`](file:///c:/Users/armut/404/Duffle/apps/web/next.config.ts))
 ```typescript
 const nextConfig = {
   productionBrowserSourceMaps: false,

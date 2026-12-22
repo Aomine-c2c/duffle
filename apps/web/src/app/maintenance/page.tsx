@@ -30,7 +30,7 @@ const MINING_CONTROLS = [
   "Fibre and copper inspections must not create trip hazards or compromise electrical, fire, access-control or process-safety requirements. Treat damaged fibre and electrical infrastructure as a site hazard and escalate.",
   "CCTV footage, user accounts, logs and business data are sensitive. Follow company retention, privacy, evidence-handling and access-control policies.",
   "Electrical work, UPS battery work, rack power work and work at height must be performed only by competent, authorised personnel under site permit-to-work / lockout-tagout requirements where applicable.",
-  "Frequencies are suggested baseline intervals. Adjust them to manufacturer recommendations, site risk assessments, asset criticality, regulatory obligations and Bikita Minerals' approved procedures.",
+  "Frequencies are suggested baseline intervals. Adjust them to manufacturer recommendations, site risk assessments, asset criticality, regulatory obligations and Duffle' approved procedures.",
 ];
 
 const ROLE_MATRIX = [
@@ -241,7 +241,7 @@ export default function MaintenancePage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `Bikita_IT_Maintenance_Plan_${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `Duffle_IT_Maintenance_Plan_${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -261,7 +261,7 @@ export default function MaintenancePage() {
               </h1>
             </div>
             <p className="text-sm text-muted-foreground mt-1">
-              Bikita Minerals IT Department — {tasks.length} scheduled preventive-maintenance activities across 7 frequencies
+              Duffle IT Department — {tasks.length} scheduled preventive-maintenance activities across 7 frequencies
             </p>
           </div>
 
@@ -474,7 +474,7 @@ export default function MaintenancePage() {
                 <h2 className="text-lg font-bold text-foreground">Mining-Site Controls &amp; Boundaries</h2>
               </div>
               <p className="text-xs text-muted-foreground">
-                Mandatory safety, OT/ICS isolation, and change-control boundaries for Bikita Minerals IT operations.
+                Mandatory safety, OT/ICS isolation, and change-control boundaries for Duffle IT operations.
               </p>
               <ul className="space-y-3">
                 {MINING_CONTROLS.map((rule, i) => (
